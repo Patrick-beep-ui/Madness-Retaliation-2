@@ -39,8 +39,8 @@ Proceso acordado: inspeccionar y modificar el SWF como en las pruebas 01 y 02, a
 
 - [x] 2.1 Diseñar y conectar un recorrido de prueba de 4–6 salas con una ramificación.
 - [x] 2.2 Adaptar el mapa visual y el minimapa para que coincidan con las conexiones nuevas.
-- [ ] 2.3 Mover un locker y modificar su contenido usando armas, cabezas, cuerpos y consumibles existentes.
-- [ ] 2.4 Incorporar un acceso con tarjeta y colocar la tarjeta en una zona alcanzable.
+- [x] 2.3 Mover un locker y modificar su contenido usando armas, cabezas, cuerpos y consumibles existentes.
+- [x] 2.4 Incorporar un acceso con tarjeta y colocar la tarjeta en una zona alcanzable.
 - [ ] 2.5 Comprobar recorridos de ida y vuelta, marcador del mapa, desbloqueo, recogida de objetos y guardado/carga.
 
 Entregable: SWF de recorrido nuevo con mapa, recompensa y acceso funcionales.

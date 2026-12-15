@@ -1,35 +1,53 @@
 # Fase 2 — Sector de seis salas
 
-## Entrega 1: recorrido y mapas
-
-Se ha preparado el recorrido siguiente:
+## Recorrido
 
 ```mermaid
 flowchart LR
     A["1. Inicio"] <--> B["2. Cruce"]
-    B <--> C["3. Acceso"]
-    C <--> D["4. Sala final"]
-    B <--> E["5. Bodega"]
-    E <--> F["6. Armería"]
+    B <--> C["3. Acceso cerrado"]
+    C <-->|Tarjeta nivel 1| D["4. Sala final"]
+    B <--> E["5. Bodega: tarjeta"]
+    E <--> F["6. Armería: recompensa"]
 ```
 
-Desde el inicio, avanza a la derecha hasta el cruce. El camino principal sigue a la derecha por la sala 3 hacia la 4. Desde el cruce, baja a la bodega y avanza a la derecha para visitar la armería. Puedes volver por los mismos caminos.
+| Sala | Cómo llegar | Contenido |
+| --- | --- | --- |
+| 1. Inicio | START NEW GAME | Sala segura para revisar equipo |
+| 2. Cruce | Derecha desde 1 | Dos enemigos básicos; bifurcación |
+| 3. Acceso | Derecha desde 2 | Puerta derecha con requisito de tarjeta nivel 1 |
+| 4. Final | Derecha desde 3, después de abrir la puerta | Agente de lentes rojos con Desert Eagle y un enemigo básico |
+| 5. Bodega | Abajo desde 2 | Dos enemigos básicos y locker con la tarjeta nivel 1 |
+| 6. Armería | Derecha desde 5 | Locker con Ingram MAC-10, bandana y dos medkits |
 
-El mapa grande y el minimapa utilizan el nuevo recorrido. El mapa descubre los nodos conforme exploras y el contador de exploración corresponde a seis salas.
+Puedes volver por los mismos caminos. La armería es opcional; la bodega forma parte del recorrido para obtener la tarjeta. Se conservan los cuatro objetos adicionales del inventario inicial.
 
-Hay encuentros sencillos en el cruce y la bodega; la sala final contiene el agente de lentes rojos con su Desert Eagle y un enemigo básico. Se conservan los cuatro objetos adicionales del inventario inicial.
+## Cómo jugar esta prueba
 
-En esta primera entrega todavía no hay bloqueo por tarjeta ni recompensas de lockers. Se incorporarán en el segundo commit.
+1. Abre el SWF de la raíz con Flash Player y elige START NEW GAME.
+2. Avanza al cruce y completa el encuentro.
+3. Visita el acceso de la derecha: la puerta hacia la sala final debe rechazar el paso sin tarjeta.
+4. Regresa al cruce y baja a la bodega. Completa el encuentro y recoge la tarjeta del locker.
+5. Desde la bodega puedes ir a la derecha hasta la armería y recoger/equipar sus recompensas.
+6. Vuelve al cruce, ve al acceso y pulsa el panel de la puerta para desbloquearla con la tarjeta.
+7. Entra en la sala final y completa el encuentro.
 
-## Cómo comprobar esta entrega
+El objetivo de este sector de prueba es recorrerlo y completar ese último encuentro. No se ha trasladado aquí la batalla final ni la secuencia de cierre de la campaña original.
 
-- Abre el SWF de la raíz con el mismo Flash Player y elige START NEW GAME.
-- Visita las seis salas y comprueba las conexiones de ida y vuelta.
-- Abre el mapa y observa el marcador y las salas exploradas.
-- Comprueba el minimapa al desplazarte y completa los encuentros.
+## Mapa y guardado
 
-Guardado independiente para esta entrega: `madness_fase2_mapa`.
+El mapa grande y el minimapa representan las seis salas; sus nodos se muestran al explorarlas. El contador de exploración corresponde a seis salas.
 
-## Estado de comprobación
+Guardado separado: `madness_fase2_sector`. No carga la partida de la prueba 02 ni la primera entrega del mapa. Empieza una partida nueva.
 
-El archivo se inspeccionó con el descompilador y se renderizó la representación visual del mapa. La confirmación jugando en Flash Player queda pendiente.
+Al probar guardado/carga, comprueba que se conserven la tarjeta, el equipo recogido, los lockers vaciados, la exploración y la puerta abierta. Los enemigos al regresar/cargar siguen la lógica original del juego.
+
+## Entregas en fase/1
+
+1. Recorrido y mapas.
+2. Progresión y recompensas.
+3. Correcciones de presentación y guía de comprobación.
+
+## Estado
+
+El archivo se ha inspeccionado con el descompilador para comprobar las conexiones, el acceso y las recompensas. Se renderizó la representación visual del mapa. La confirmación de navegación, desbloqueo y guardado/carga jugando en Flash Player queda pendiente.

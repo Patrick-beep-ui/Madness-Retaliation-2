@@ -28,3 +28,12 @@ El SWF permanece igual a la prueba 02. Se mantiene el guardado `madness_test_inv
 - Se mantiene el inventario adicional de las pruebas anteriores.
 - Guardado independiente `madness_fase2_mapa`. Empezar con START NEW GAME.
 - Inspección del SWF y renderizado del mapa realizados; comprobación en Flash Player pendiente.
+
+## Fase 2 — Entrega 2: progresión y recompensas
+
+- Locker con tarjeta nivel 1 en la bodega (sala 5).
+- Puerta derecha de la sala 3 bloqueada hasta obtener esa tarjeta.
+- Locker de la armería (sala 6) con Ingram MAC-10, bandana y dos medkits.
+- Acceso nivel 1 señalado en el mapa.
+- Guardado independiente `madness_fase2_sector`; requiere START NEW GAME para esta prueba.
+- Datos del SWF comprobados con el descompilador; comprobación jugando pendiente.

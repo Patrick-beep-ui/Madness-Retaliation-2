@@ -12,7 +12,7 @@ Abre **[Madness_Retaliation_Prueba.swf](Madness_Retaliation_Prueba.swf)** con el
 
 Cada entrega actualizará ese mismo archivo por commit. No hace falta compilar ni instalar herramientas de desarrollo.
 
-**Versión actual:** fase 2, entrega 1: recorrido de seis salas con mapa y minimapa nuevos. Conserva los cuatro objetos iniciales. Empieza con START NEW GAME; guardado independiente `madness_fase2_mapa`.
+**Versión actual:** fase 2, entrega 2: sector de seis salas, tarjeta nivel 1, acceso cerrado y locker redistribuido. Conserva los cuatro objetos iniciales. Empieza con START NEW GAME; guardado independiente `madness_fase2_sector`.
 
 ## Documentación
 
