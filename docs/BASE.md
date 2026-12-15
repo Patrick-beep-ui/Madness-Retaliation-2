@@ -1,6 +1,6 @@
 # Base técnica y funcional
 
-Esta documentación describe la prueba 02, derivada de Madness Retaliation v1.5.8. Las referencias enlazan al código descompilado que acompaña al repositorio. Se documentan los subsistemas necesarios para continuar el mod; no se ha auditado exhaustivamente cada método ni cada encuentro.
+Esta documentación describe la prueba 02, derivada de Madness Retaliation v1.5.8. Los nombres de clases y funciones corresponden al código observado al descompilar el SWF. Se documentan los subsistemas necesarios para continuar el mod; no se ha auditado exhaustivamente cada método ni cada encuentro.
 
 ## Arquitectura
 
@@ -20,14 +20,14 @@ flowchart TD
 
 | Componente | Responsabilidad | Referencia |
 | --- | --- | --- |
-| `Game_fla.MainTimeline` | Datos del mapa, campaña, cambio de sala, lockers, accesos, jefes y persistencia | [MainTimeline.as](../reference/as3/Game_fla/MainTimeline.as) |
-| `GameEngine` | Creación de la cuadrícula, turnos, ataques, movimiento, IA, efectos y victoria | [GameEngine.as](../reference/as3/GameEngine.as) |
-| `Char` | Representación del personaje y modificadores de equipo | [Char.as](../reference/as3/Char.as) |
-| `ITEM` | Identificadores y alias de objetos | [ITEM.as](../reference/as3/ITEM.as) |
-| `EquipMenu` | Stock, cambio de equipo, descripciones y estadísticas mostradas | [EquipMenu.as](../reference/as3/EquipMenu.as) |
-| `MapMenu` | Símbolos visuales de las salas y marcador | [MapMenu.as](../reference/as3/MapMenu.as) |
-| `LootMenu` | Selección de recompensas de un locker | [LootMenu.as](../reference/as3/LootMenu.as) |
-| `SaveMenu` | Presentación de partida guardada y acciones de persistencia | [SaveMenu.as](../reference/as3/SaveMenu.as) |
+| `Game_fla.MainTimeline` | Datos del mapa, campaña, cambio de sala, lockers, accesos, jefes y persistencia | `MainTimeline.as` |
+| `GameEngine` | Creación de la cuadrícula, turnos, ataques, movimiento, IA, efectos y victoria | `GameEngine.as` |
+| `Char` | Representación del personaje y modificadores de equipo | `Char.as` |
+| `ITEM` | Identificadores y alias de objetos | `ITEM.as` |
+| `EquipMenu` | Stock, cambio de equipo, descripciones y estadísticas mostradas | `EquipMenu.as` |
+| `MapMenu` | Símbolos visuales de las salas y marcador | `MapMenu.as` |
+| `LootMenu` | Selección de recompensas de un locker | `LootMenu.as` |
+| `SaveMenu` | Presentación de partida guardada y acciones de persistencia | `SaveMenu.as` |
 
 ## Entrada a una sala
 
@@ -55,17 +55,17 @@ En salas ya exploradas, `nextRoom` puede omitir enemigos según el estado de la 
 - `Char` aplica modificadores al cambiar cabeza y cuerpo; vida, defensa, AP máximos y regeneración no provienen únicamente de la clase.
 - En `setCharData`, un `abshp` positivo de un enemigo sustituye su vida actual y máxima. Para el jugador el campo guarda vida actual y se trata de otra manera.
 - `endPlayerTurn` habilita la fase enemiga. `frameFunc` y las rutinas de IA coordinan sus acciones; `startPlayerTurn` prepara el siguiente turno y llama a las rutinas de regeneración de AP.
-- Hay excepciones y efectos especiales: humo, aturdimiento, JHP, equipo de jefes, resurrección y secuencias de la sala final. No se ha simplificado esa lógica en el constructor.
+- Hay excepciones y efectos especiales: humo, aturdimiento, JHP, equipo de jefes, resurrección y secuencias de la sala final. Esa lógica permanece en el juego.
 
 Referencias principales: `GameEngine.setWeaponStats`, `setCharData`, `hurtChar`, `shootEnemy`, `moveChar`, `endPlayerTurn`, `startPlayerTurn`, `frameFunc`, `checkForWin` y `checkForLose`.
 
 ## Animaciones y lógica están relacionadas
 
-Las animaciones no son únicamente imágenes que acompañan al combate. Hay callbacks en fotogramas que disparan efectos, cambian estados y devuelven el control al motor. [Char_Body_129.as](../reference/as3/Game_fla/Char_Body_129.as) contiene muchos de esos callbacks. También existen clases para manos, armas y secuencias de jefes.
+Las animaciones no son únicamente imágenes que acompañan al combate. Hay callbacks en fotogramas que disparan efectos, cambian estados y devuelven el control al motor. `Char_Body_129.as` contiene muchos de esos callbacks. También existen clases para manos, armas y secuencias de jefes.
 
 Esto es relevante para armas nuevas, el brazo mutante de Hank y variantes de Tricky: conservar o crear la animación requiere mantener sus momentos de ejecución y su relación con el motor.
 
-La construcción de fase 1 preserva byte por byte todas las etiquetas ajenas al código, incluidas líneas de tiempo, gráficos y sonidos. Conserva también el código de esos callbacks; solo permite sustituir las regiones de datos indexadas y el nombre de guardado.
+Las primeras pruebas conservaron los recursos y las animaciones originales. Seguiremos comprobando esa relación al modificar el SWF.
 
 ## Inventario y lockers
 
@@ -79,11 +79,11 @@ Las armas tienen dos convenciones de ID: el ID del inventario y el ID de arma eq
 
 `roomdata` define conexiones `[izquierda, derecha, arriba, abajo]`; `0` significa ausencia de salida. El mapa visual contiene instancias `r1` a `r176`. `updateMaps` utiliza sus posiciones para el marcador y su visibilidad para mostrar exploración.
 
-Cambiar conexiones en JSON **no redibuja esos símbolos**. La base permite modificar los datos, pero la fase 2 debe adaptar mapa y minimapa y comprobar que coincidan. También hay límites de 176 salas y condiciones de eventos codificados en diferentes funciones.
+Cambiar las conexiones **no redibuja esos símbolos**. La fase 2 debe adaptar tanto las conexiones como el mapa visual y el minimapa, y comprobar que coincidan. También hay límites de 176 salas y condiciones de eventos codificados en diferentes funciones.
 
 ## Guardado y compatibilidad
 
-`SharedObject.getLocal` almacena una partida local. La configuración actual utiliza `madness_test_inv002`, compartida por la carga principal, `SaveMenu` y la vista de carga del menú. El constructor actualiza la cadena común cuando cambiamos el identificador.
+`SharedObject.getLocal` almacena una partida local. La configuración actual utiliza `madness_test_inv002`, compartida por la carga principal, `SaveMenu` y la vista de carga del menú. Cuando separemos el guardado de una versión, habrá que actualizar sus referencias de forma consistente.
 
 | Dato persistido | Uso |
 | --- | --- |
@@ -97,8 +97,6 @@ El mapa lógico y la distribución inicial de enemigos se definen en el SWF; los
 
 ## Lo demostrado y lo pendiente
 
-Demostrado jugando por Patrick: inventario añadido, equipamiento, uso en combate, cinemática, guardado/carga y primer encuentro con agente de lentes rojos.
+Demostrado jugando por Patrick: inventario añadido, equipamiento, combate, cinemática, guardado/carga y primer encuentro con agente de lentes rojos.
 
-Demostrado por construcción y lectura independiente: reproducción exacta de la base y generación de inicializadores más largos con actualización de longitudes, pila y constantes.
-
-Pendiente: ejecución en Flash Player de una construcción con tablas redimensionadas, mapa visual nuevo, más de 176 salas, recursos nuevos, catálogo ampliado y habilidades nuevas. Las comprobaciones estáticas no equivalen a esas pruebas jugables.
+Pendiente: mapa nuevo, redistribución completa de campaña, recursos nuevos, catálogo ampliado y habilidades nuevas. Cada cambio se preparará y comprobará de forma gradual.

@@ -2,7 +2,7 @@
 
 Objetivo: crear una continuación personal conservando las mecánicas, animaciones y sensación del juego original. Primero construiremos una campaña con los recursos existentes; después ampliaremos el catálogo y los comportamientos.
 
-Estado: fases 0 y 1 completadas en el alcance descrito; fases 2–9 pendientes. La fase 1 conserva el mismo SWF comprobado de la prueba 02. Los archivos temporales con tablas redimensionadas pasaron construcción y descompilación independiente; su ejecución en Flash Player se comprobará antes de publicar el recorrido de fase 2. La ejecución de las pruebas 01 y 02 fue confirmada por Patrick en su computadora. Las propuestas de contenido y cantidades siguientes son objetivos de trabajo, no funcionalidades ya implementadas.
+Estado: pruebas iniciales completadas y documentación de la base preparada. Continuaremos modificando gradualmente el SWF y entregándolo por commit en este repositorio.
 
 ## Forma de trabajar
 
@@ -21,19 +21,19 @@ Estado: fases 0 y 1 completadas en el alcance descrito; fases 2–9 pendientes. 
 - [x] 0.4 Sustituir un enemigo del primer combate por el agente de lentes rojos con Desert Eagle y 10 HP.
 - [x] 0.5 Confirmar el funcionamiento de la prueba 02.
 
-Entregables existentes: SWF original, paquete de inspección, prueba 01 de inventario y prueba 02 del primer encuentro, con sus paquetes técnicos.
+Entregables comprobados: prueba 01 de inventario y prueba 02 del primer encuentro. El SWF actual es la prueba 02.
 
-## Fase 1 — Base de edición y construcción
+## Fase 1 — Entender y documentar la base
 
-- [x] 1.1 Organizar el original, las versiones comprobadas, los scripts y los registros de cambios en una estructura versionada.
-- [x] 1.2 Separar las definiciones de salas, conexiones, enemigos, accesos y recompensas en archivos editables.
-- [x] 1.3 Preparar un proceso de construcción que soporte cambios de tamaño en esas definiciones; los primeros parches solo demostraron sustituciones de igual longitud.
-- [x] 1.4 Identificar las dependencias entre números de sala, jefes, tarjetas, eventos, exploración y guardado.
-- [x] 1.5 Comprobar una construcción de referencia que preserve el funcionamiento ya verificado.
+- [x] 1.1 Identificar las clases y estructuras principales del juego.
+- [x] 1.2 Documentar combate, animaciones, inventario, salas y guardado.
+- [x] 1.3 Documentar identificadores y dependencias de los eventos.
+- [x] 1.4 Añadir diagramas sencillos para compartir el entendimiento del juego.
+- [x] 1.5 Mantener el SWF comprobado en GitHub con un nombre estable.
 
-Entregable: base de trabajo reproducible y una versión de referencia jugable.
+Entregable: documentación de consulta junto al juego comprobado.
 
-Cierre: poder hacer una modificación de datos y producir un SWF válido, con cambios delimitados, conservando los recursos y comportamientos requeridos. Validar jugando cualquier reconstrucción que afecte código o recursos previamente no transformados.
+Proceso acordado: inspeccionar y modificar el SWF como en las pruebas 01 y 02, actualizarlo por commit y comprobar cada cambio jugando.
 
 ## Fase 2 — Mapa nuevo mínimo y lockers
 
@@ -132,7 +132,7 @@ Cierre: una partida completa confirmada y un paquete final reproducible, sin pro
 
 ## Siguiente tarea
 
-Siguiente tarea: 2.1, diseñar el recorrido de prueba de 4–6 salas. Antes de entregarlo, comprobar jugando los cambios de tamaño de tablas y adaptar el mapa visual y el minimapa. Las versiones futuras se entregan por commit en este repositorio, manteniendo Madness_Retaliation_Prueba.swf como nombre estable.
+Siguiente tarea: 2.1, diseñar el recorrido de prueba de 4–6 salas. Se preparará gradualmente, adaptando las conexiones, el mapa visual y el minimapa. Las versiones futuras se entregan por commit en este repositorio, manteniendo Madness_Retaliation_Prueba.swf como nombre estable.
 
 ## Bitácora de confirmaciones
 

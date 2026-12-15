@@ -1,10 +1,10 @@
 # Catálogo de identificadores
 
-Los valores se contrastaron con `ITEM.as`, `EquipMenu.showData` y `GameEngine.setWeaponStats`. Los nombres de esta tabla son etiquetas de consulta; las descripciones completas del juego permanecen en [EquipMenu.as](../reference/as3/EquipMenu.as). Todos los alias exactos de `ITEM` están en [item_ids.json](../reference/item_ids.json).
+Los valores se contrastaron con `ITEM.as`, `EquipMenu.showData` y `GameEngine.setWeaponStats` al inspeccionar el SWF. Los nombres de esta tabla son etiquetas de consulta; las descripciones completas permanecen dentro del juego.
 
 ## Armas
 
-**El ID del inventario no es el ID del arma equipada.** `lockers` de tipo `hand` y los índices de `inventory.weapons` usan la segunda columna. `weapon1` y `weapon2` de un personaje usan la tercera.
+**El ID del inventario no es el ID del arma equipada.** Las recompensas de `lootdata` de tipo `hand` y los índices de `gear_hand` usan la segunda columna. `weapon1` y `weapon2` de un personaje usan la tercera.
 
 | Arma | ID de inventario / stock | ID equipada |
 | --- | ---: | ---: |
@@ -30,7 +30,7 @@ Los valores se contrastaron con `ITEM.as`, `EquipMenu.showData` y `GameEngine.se
 | Bren | 19 | 20 |
 | M60 | 20 | 21 |
 
-Por ejemplo, para dar una Desert Eagle en un locker se usa `id: 11`; para equiparla a un enemigo se usa `weapon1: 12`. El constructor conserva esta distinción.
+Por ejemplo, para dar una Desert Eagle en un locker se usa `id: 11`; para equiparla a un enemigo se usa `weapon1: 12`. Esa distinción debe conservarse al modificar los datos.
 
 ## Cabezas y cuerpos
 
@@ -77,4 +77,4 @@ Los alias de `ITEM` se reutilizan por categoría. `ITEM.WHITE`, por ejemplo, val
 | 10 | Scanner |
 | 11 | Viales de ADN |
 
-Halo y PID también tienen estado y secuencias particulares; no se representan simplemente como otro ID de esta tabla. La capacidad de recompensas del constructor no implica que todos los objetos de progreso funcionen en cualquier sala: consultar [EVENTOS.md](EVENTOS.md).
+Halo y PID también tienen estado y secuencias particulares; no se representan simplemente como otro ID de esta tabla. Los objetos de progreso no funcionan necesariamente igual en cualquier sala: consultar [EVENTOS.md](EVENTOS.md).

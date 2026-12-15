@@ -1,5 +1,0 @@
-*.swf binary
-*.py text eol=lf
-*.json text eol=lf
-*.md text eol=lf
-reference/as3/** text eol=lf
