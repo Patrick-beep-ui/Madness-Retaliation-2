@@ -37,3 +37,18 @@ Guardado separado: `madness_fase3_recorrido`. Empezar con START NEW GAME.
 En este primer commit la sala de extracción marca el destino del recorrido; su señal de cierre se añadirá en la cuarta entrega. El contenido del sector se completará con los siguientes commits.
 
 Estado: conexiones y datos inspeccionados en el SWF; mapa renderizado. La prueba jugando de esta versión está pendiente.
+
+## Entrega 2 — Encuentros e inventario de campaña
+
+| Sala | Encuentro | Composición |
+| --- | --- | --- |
+| 2. Patio | Primer contacto | Tres enemigos básicos; uno lleva Glock |
+| 5. Bodega | Grupo mixto | Dos agentes 1337 y un enemigo básico |
+| 10. Galería | Tiradores | Agente con MP5, agente con Beretta y un enemigo de melee |
+| 11. Seguridad | Última defensa | Agente de lentes rojos con Desert Eagle, dos agentes 1337 y un enemigo básico |
+
+Se conserva la vida de las plantillas utilizadas: 3 para básicos, 5 para 1337 y 10 para el agente de lentes rojos. Las estadísticas globales de armas y equipo no se modifican.
+
+El grupo empieza con el equipamiento original del juego. Se retiran la Desert Eagle, Mossberg, Assault Helmet y Assault Armor gratuitos de las pruebas previas: las mejoras se conseguirán en los lockers.
+
+Guardado independiente de esta entrega: `madness_fase3_encuentros`. La distribución definitiva de recompensas y tarjeta se incorpora en la entrega 3.

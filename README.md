@@ -12,7 +12,7 @@ Abre **[Madness_Retaliation_Prueba.swf](Madness_Retaliation_Prueba.swf)** con el
 
 Cada entrega actualizará ese mismo archivo por commit. No hace falta compilar ni instalar herramientas de desarrollo.
 
-**Versión actual:** fase 3, entrega 1: recorrido de 12 salas hacia el punto de extracción. Empieza con START NEW GAME; guardado independiente `madness_fase3_recorrido`.
+**Versión actual:** fase 3, entrega 2: recorrido de 12 salas, cuatro encuentros diferentes e inventario inicial de campaña. Empieza con START NEW GAME; guardado independiente `madness_fase3_encuentros`.
 
 ## Documentación
 

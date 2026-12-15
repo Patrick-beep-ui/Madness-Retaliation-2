@@ -58,3 +58,11 @@ Patrick confirmó que todo el sector funciona correctamente, incluyendo la progr
 - En esta entrega se conserva temporalmente el equipo gratuito y los encuentros sencillos de la prueba anterior.
 - Guardado independiente `madness_fase3_recorrido`.
 - Datos del SWF inspeccionados y mapa renderizado; prueba jugando de la fase 3 pendiente.
+
+## Fase 3 — Entrega 2: encuentros e inventario
+
+- Cuatro encuentros diferentes: patio, bodega, galería y seguridad.
+- Mezcla de enemigos básicos, agentes 1337, tiradores y agente de lentes rojos, con equipo y valores originales de esas plantillas.
+- Inventario inicial de campaña restaurado al del juego original; se retiran los cuatro objetos gratuitos de prueba.
+- Guardado separado `madness_fase3_encuentros`.
+- Datos inspeccionados en el SWF; comprobación jugando pendiente.
