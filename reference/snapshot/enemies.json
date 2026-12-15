@@ -1,0 +1,4027 @@
+{
+  "3": [
+    {
+      "col": 6,
+      "row": 3,
+      "weapon1": 12,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    },
+    {
+      "col": 6,
+      "row": 1,
+      "weapon1": 2,
+      "head": 1,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 3
+    },
+    {
+      "col": 7,
+      "row": 2,
+      "weapon1": 2,
+      "head": 1,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 3
+    },
+    {
+      "col": 7,
+      "row": 4,
+      "weapon1": 2,
+      "head": 1,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 3
+    }
+  ],
+  "6": [
+    {
+      "col": 6,
+      "row": 3,
+      "weapon1": 2,
+      "head": 1,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 3
+    },
+    {
+      "col": 6,
+      "row": 1,
+      "weapon1": 2,
+      "head": 1,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 3
+    },
+    {
+      "col": 7,
+      "row": 2,
+      "weapon1": 2,
+      "head": 1,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 3
+    },
+    {
+      "col": 7,
+      "row": 5,
+      "weapon1": 2,
+      "head": 1,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 3
+    },
+    {
+      "col": 8,
+      "row": 4,
+      "weapon1": 11,
+      "head": 1,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 3
+    }
+  ],
+  "9": [
+    {
+      "col": 10,
+      "row": 0,
+      "weapon1": 11,
+      "head": 1,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 3
+    },
+    {
+      "col": 10,
+      "row": 5,
+      "weapon1": 11,
+      "head": 1,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 3
+    }
+  ],
+  "10": [
+    {
+      "col": 5,
+      "row": 3,
+      "weapon1": 2,
+      "head": 1,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 3
+    },
+    {
+      "col": 6,
+      "row": 1,
+      "weapon1": 2,
+      "head": 1,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 3
+    },
+    {
+      "col": 7,
+      "row": 2,
+      "weapon1": 2,
+      "head": 1,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 3
+    },
+    {
+      "col": 9,
+      "row": 5,
+      "weapon1": 2,
+      "head": 1,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 3
+    },
+    {
+      "col": 10,
+      "row": 4,
+      "weapon1": 11,
+      "head": 1,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 3
+    },
+    {
+      "col": 9,
+      "row": 0,
+      "weapon1": 11,
+      "head": 1,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 3
+    }
+  ],
+  "11": [
+    {
+      "col": 6,
+      "row": 1,
+      "weapon1": 2,
+      "head": 1,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 3
+    },
+    {
+      "col": 7,
+      "row": 3,
+      "weapon1": 2,
+      "head": 1,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 3
+    },
+    {
+      "col": 8,
+      "row": 2,
+      "weapon1": 2,
+      "head": 1,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 3
+    },
+    {
+      "col": 8,
+      "row": 5,
+      "weapon1": 3,
+      "head": 1,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 3
+    },
+    {
+      "col": 9,
+      "row": 1,
+      "weapon1": 11,
+      "head": 1,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 3
+    },
+    {
+      "col": 9,
+      "row": 4,
+      "weapon1": 11,
+      "head": 1,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 3
+    }
+  ],
+  "13": [
+    {
+      "col": 6,
+      "row": 3,
+      "weapon1": 2,
+      "head": 1,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 3
+    },
+    {
+      "col": 6,
+      "row": 1,
+      "weapon1": 3,
+      "head": 1,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 3
+    },
+    {
+      "col": 7,
+      "row": 4,
+      "weapon1": 10,
+      "head": 1,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 3
+    },
+    {
+      "col": 8,
+      "row": 2,
+      "weapon1": 2,
+      "head": 1,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 3
+    },
+    {
+      "col": 8,
+      "row": 5,
+      "weapon1": 3,
+      "head": 1,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 3
+    },
+    {
+      "col": 9,
+      "row": 4,
+      "weapon1": 10,
+      "head": 1,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 3
+    }
+  ],
+  "17": [
+    {
+      "col": 6,
+      "row": 3,
+      "weapon1": 2,
+      "head": 1,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 3
+    },
+    {
+      "col": 6,
+      "row": 1,
+      "weapon1": 3,
+      "head": 1,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 3
+    },
+    {
+      "col": 7,
+      "row": 4,
+      "weapon1": 10,
+      "head": 1,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 3
+    },
+    {
+      "col": 8,
+      "row": 0,
+      "weapon1": 2,
+      "head": 1,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 3
+    },
+    {
+      "col": 8,
+      "row": 5,
+      "weapon1": 3,
+      "head": 1,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 3
+    },
+    {
+      "col": 9,
+      "row": 3,
+      "weapon1": 11,
+      "head": 10,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 5
+    }
+  ],
+  "18": [
+    {
+      "col": 5,
+      "row": 1,
+      "weapon1": 4,
+      "head": 1,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 3
+    },
+    {
+      "col": 6,
+      "row": 4,
+      "weapon1": 4,
+      "head": 1,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 3
+    },
+    {
+      "col": 10,
+      "row": 3,
+      "weapon1": 17,
+      "head": 10,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 5
+    },
+    {
+      "col": 7,
+      "row": 2,
+      "weapon1": 10,
+      "head": 10,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 5
+    },
+    {
+      "col": 8,
+      "row": 5,
+      "weapon1": 5,
+      "head": 10,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 5
+    },
+    {
+      "col": 9,
+      "row": 1,
+      "weapon1": 11,
+      "head": 10,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 5
+    }
+  ],
+  "21": [
+    {
+      "col": 5,
+      "row": 4,
+      "weapon1": 10,
+      "head": 1,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 3
+    },
+    {
+      "col": 6,
+      "row": 1,
+      "weapon1": 10,
+      "head": 1,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 3
+    },
+    {
+      "col": 10,
+      "row": 2,
+      "weapon1": 17,
+      "head": 10,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 5
+    },
+    {
+      "col": 7,
+      "row": 3,
+      "weapon1": 17,
+      "head": 10,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 5
+    },
+    {
+      "col": 8,
+      "row": 0,
+      "weapon1": 12,
+      "head": 10,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 5
+    },
+    {
+      "col": 9,
+      "row": 4,
+      "weapon1": 11,
+      "head": 10,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 5
+    }
+  ],
+  "25": [
+    {
+      "col": 5,
+      "row": 4,
+      "weapon1": 10,
+      "head": 1,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 3
+    },
+    {
+      "col": 5,
+      "row": 1,
+      "weapon1": 10,
+      "head": 1,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 3
+    },
+    {
+      "col": 6,
+      "row": 5,
+      "weapon1": 11,
+      "head": 10,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 5
+    },
+    {
+      "col": 7,
+      "row": 0,
+      "weapon1": 11,
+      "head": 10,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 5
+    },
+    {
+      "col": 9,
+      "row": 2,
+      "weapon1": 12,
+      "head": 10,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 5
+    },
+    {
+      "col": 7,
+      "row": 4,
+      "weapon1": 17,
+      "head": 10,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 5
+    }
+  ],
+  "26": [
+    {
+      "col": 9,
+      "row": 0,
+      "weapon1": 12,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    },
+    {
+      "col": 8,
+      "row": 4,
+      "weapon1": 12,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    }
+  ],
+  "28": [
+    {
+      "col": 5,
+      "row": 4,
+      "weapon1": 10,
+      "head": 10,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 5
+    },
+    {
+      "col": 6,
+      "row": 3,
+      "weapon1": 10,
+      "head": 10,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 5
+    },
+    {
+      "col": 6,
+      "row": 2,
+      "weapon1": 10,
+      "head": 10,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 5
+    },
+    {
+      "col": 5,
+      "row": 1,
+      "weapon1": 10,
+      "head": 10,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 5
+    },
+    {
+      "col": 8,
+      "row": 2,
+      "weapon1": 12,
+      "head": 10,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 5
+    },
+    {
+      "col": 9,
+      "row": 3,
+      "weapon1": 17,
+      "head": 10,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 5
+    }
+  ],
+  "30": [
+    {
+      "col": 8,
+      "row": 1,
+      "weapon1": 17,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    },
+    {
+      "col": 9,
+      "row": 5,
+      "weapon1": 18,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    },
+    {
+      "col": 6,
+      "row": 3,
+      "weapon1": 3,
+      "head": 10,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 5
+    },
+    {
+      "col": 6,
+      "row": 2,
+      "weapon1": 4,
+      "head": 10,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 5
+    }
+  ],
+  "31": [
+    {
+      "col": 6,
+      "row": 0,
+      "weapon1": 12,
+      "head": 1,
+      "armor": 3,
+      "charclass": "NONE",
+      "abshp": 4
+    },
+    {
+      "col": 5,
+      "row": 1,
+      "weapon1": 3,
+      "head": 1,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 3
+    },
+    {
+      "col": 5,
+      "row": 2,
+      "weapon1": 4,
+      "head": 4,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 4
+    },
+    {
+      "col": 5,
+      "row": 3,
+      "weapon1": 4,
+      "head": 4,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 4
+    },
+    {
+      "col": 5,
+      "row": 4,
+      "weapon1": 3,
+      "head": 1,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 3
+    },
+    {
+      "col": 6,
+      "row": 5,
+      "weapon1": 12,
+      "head": 1,
+      "armor": 3,
+      "charclass": "NONE",
+      "abshp": 4
+    },
+    {
+      "col": 8,
+      "row": 1,
+      "weapon1": 17,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    },
+    {
+      "col": 8,
+      "row": 4,
+      "weapon1": 17,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    }
+  ],
+  "32": [
+    {
+      "col": 6,
+      "row": 3,
+      "weapon1": 4,
+      "head": 1,
+      "armor": 3,
+      "charclass": "NONE",
+      "abshp": 4
+    },
+    {
+      "col": 6,
+      "row": 1,
+      "weapon1": 3,
+      "head": 1,
+      "armor": 4,
+      "charclass": "NONE",
+      "abshp": 4
+    },
+    {
+      "col": 7,
+      "row": 4,
+      "weapon1": 12,
+      "head": 2,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 4
+    },
+    {
+      "col": 8,
+      "row": 2,
+      "weapon1": 5,
+      "head": 1,
+      "armor": 3,
+      "charclass": "NONE",
+      "abshp": 4
+    },
+    {
+      "col": 8,
+      "row": 5,
+      "weapon1": 3,
+      "head": 1,
+      "armor": 4,
+      "charclass": "NONE",
+      "abshp": 4
+    },
+    {
+      "col": 9,
+      "row": 4,
+      "weapon1": 12,
+      "head": 2,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 4
+    }
+  ],
+  "34": [
+    {
+      "col": 8,
+      "row": 1,
+      "weapon1": 17,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    },
+    {
+      "col": 9,
+      "row": 5,
+      "weapon1": 18,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    },
+    {
+      "col": 6,
+      "row": 3,
+      "weapon1": 3,
+      "head": 10,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 5
+    },
+    {
+      "col": 7,
+      "row": 2,
+      "weapon1": 4,
+      "head": 10,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 5
+    }
+  ],
+  "37": [
+    {
+      "col": 5,
+      "row": 3,
+      "weapon1": 4,
+      "head": 1,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 3
+    },
+    {
+      "col": 5,
+      "row": 1,
+      "weapon1": 3,
+      "head": 1,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 3
+    },
+    {
+      "col": 6,
+      "row": 2,
+      "weapon1": 11,
+      "head": 1,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 3
+    },
+    {
+      "col": 6,
+      "row": 4,
+      "weapon1": 10,
+      "head": 1,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 3
+    },
+    {
+      "col": 7,
+      "row": 2,
+      "weapon1": 12,
+      "head": 10,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 5
+    },
+    {
+      "col": 8,
+      "row": 5,
+      "weapon1": 11,
+      "head": 10,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 5
+    },
+    {
+      "col": 9,
+      "row": 0,
+      "weapon1": 17,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    },
+    {
+      "col": 9,
+      "row": 5,
+      "weapon1": 18,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    }
+  ],
+  "39": [
+    {
+      "col": 5,
+      "row": 1,
+      "weapon1": 12,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    },
+    {
+      "col": 8,
+      "row": 3,
+      "weapon1": 12,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    },
+    {
+      "col": 5,
+      "row": 4,
+      "weapon1": 3,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    },
+    {
+      "col": 8,
+      "row": 0,
+      "weapon1": 3,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    },
+    {
+      "col": 6,
+      "row": 3,
+      "weapon1": 17,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    },
+    {
+      "col": 9,
+      "row": 2,
+      "weapon1": 17,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    },
+    {
+      "col": 7,
+      "row": 5,
+      "weapon1": 19,
+      "head": 11,
+      "armor": 11,
+      "charclass": "NONE",
+      "abshp": 15
+    },
+    {
+      "col": 10,
+      "row": 0,
+      "weapon1": 19,
+      "head": 11,
+      "armor": 11,
+      "charclass": "NONE",
+      "abshp": 15
+    }
+  ],
+  "40": [
+    {
+      "col": 5,
+      "row": 1,
+      "weapon1": 5,
+      "head": 10,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 5
+    },
+    {
+      "col": 5,
+      "row": 3,
+      "weapon1": 11,
+      "head": 10,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 5
+    },
+    {
+      "col": 6,
+      "row": 2,
+      "weapon1": 12,
+      "head": 1,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 3
+    },
+    {
+      "col": 7,
+      "row": 4,
+      "weapon1": 12,
+      "head": 1,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 3
+    },
+    {
+      "col": 7,
+      "row": 2,
+      "weapon1": 17,
+      "head": 10,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 5
+    },
+    {
+      "col": 9,
+      "row": 5,
+      "weapon1": 17,
+      "head": 10,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 5
+    }
+  ],
+  "42": [
+    {
+      "col": 5,
+      "row": 1,
+      "weapon1": 5,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    },
+    {
+      "col": 5,
+      "row": 5,
+      "weapon1": 5,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    },
+    {
+      "col": 8,
+      "row": 2,
+      "weapon1": 17,
+      "head": 10,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 5
+    },
+    {
+      "col": 9,
+      "row": 4,
+      "weapon1": 17,
+      "head": 10,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 5
+    }
+  ],
+  "44": [
+    {
+      "col": 5,
+      "row": 1,
+      "weapon1": 5,
+      "head": 1,
+      "armor": 2,
+      "charclass": "NONE",
+      "abshp": 4
+    },
+    {
+      "col": 6,
+      "row": 3,
+      "weapon1": 14,
+      "head": 4,
+      "armor": 3,
+      "charclass": "NONE",
+      "abshp": 4
+    },
+    {
+      "col": 7,
+      "row": 2,
+      "weapon1": 14,
+      "head": 10,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 5
+    },
+    {
+      "col": 8,
+      "row": 4,
+      "weapon1": 14,
+      "head": 10,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 5
+    },
+    {
+      "col": 8,
+      "row": 5,
+      "weapon1": 12,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    },
+    {
+      "col": 9,
+      "row": 3,
+      "weapon1": 17,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    }
+  ],
+  "47": [
+    {
+      "col": 5,
+      "row": 2,
+      "weapon1": 5,
+      "head": 10,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 5
+    },
+    {
+      "col": 5,
+      "row": 4,
+      "weapon1": 14,
+      "head": 2,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 4
+    },
+    {
+      "col": 6,
+      "row": 3,
+      "weapon1": 14,
+      "head": 1,
+      "armor": 3,
+      "charclass": "NONE",
+      "abshp": 4
+    },
+    {
+      "col": 6,
+      "row": 1,
+      "weapon1": 10,
+      "head": 1,
+      "armor": 2,
+      "charclass": "NONE",
+      "abshp": 4
+    },
+    {
+      "col": 7,
+      "row": 2,
+      "weapon1": 12,
+      "head": 10,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 5
+    },
+    {
+      "col": 8,
+      "row": 5,
+      "weapon1": 11,
+      "head": 10,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 5
+    },
+    {
+      "col": 9,
+      "row": 0,
+      "weapon1": 17,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    },
+    {
+      "col": 9,
+      "row": 4,
+      "weapon1": 18,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    }
+  ],
+  "50": [
+    {
+      "col": 5,
+      "row": 0,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 17,
+      "charclass": "NONE",
+      "abshp": 12
+    },
+    {
+      "col": 5,
+      "row": 5,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 16,
+      "charclass": "NONE",
+      "abshp": 12
+    },
+    {
+      "col": 5,
+      "row": 3,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 17,
+      "charclass": "NONE",
+      "abshp": 12
+    },
+    {
+      "col": 6,
+      "row": 1,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 18,
+      "charclass": "CQB",
+      "abshp": 18
+    },
+    {
+      "col": 6,
+      "row": 2,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 17,
+      "charclass": "NONE",
+      "abshp": 12
+    },
+    {
+      "col": 6,
+      "row": 5,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 17,
+      "charclass": "NONE",
+      "abshp": 12
+    },
+    {
+      "col": 7,
+      "row": 4,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 18,
+      "charclass": "CQB",
+      "abshp": 18
+    },
+    {
+      "col": 7,
+      "row": 0,
+      "weapon1": 18,
+      "head": 18,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 18
+    },
+    {
+      "col": 8,
+      "row": 2,
+      "weapon1": 18,
+      "head": 18,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 18
+    },
+    {
+      "col": 8,
+      "row": 5,
+      "weapon1": 18,
+      "head": 18,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 18
+    },
+    {
+      "col": 10,
+      "row": 3,
+      "weapon1": 19,
+      "head": 9,
+      "armor": 12,
+      "charclass": "Heavy",
+      "abshp": 32
+    }
+  ],
+  "51": [
+    {
+      "col": 5,
+      "row": 4,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 17,
+      "charclass": "NONE",
+      "abshp": 12
+    },
+    {
+      "col": 7,
+      "row": 1,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 17,
+      "charclass": "NONE",
+      "abshp": 12
+    },
+    {
+      "col": 9,
+      "row": 3,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 17,
+      "charclass": "NONE",
+      "abshp": 12
+    }
+  ],
+  "52": [
+    {
+      "col": 5,
+      "row": 2,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 17,
+      "charclass": "NONE",
+      "abshp": 12
+    },
+    {
+      "col": 5,
+      "row": 4,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 17,
+      "charclass": "NONE",
+      "abshp": 12
+    },
+    {
+      "col": 6,
+      "row": 3,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 17,
+      "charclass": "NONE",
+      "abshp": 12
+    },
+    {
+      "col": 7,
+      "row": 2,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 17,
+      "charclass": "NONE",
+      "abshp": 12
+    },
+    {
+      "col": 8,
+      "row": 5,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 17,
+      "charclass": "NONE",
+      "abshp": 12
+    },
+    {
+      "col": 9,
+      "row": 0,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 17,
+      "charclass": "NONE",
+      "abshp": 12
+    }
+  ],
+  "53": [
+    {
+      "col": 5,
+      "row": 3,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 17,
+      "charclass": "NONE",
+      "abshp": 12
+    },
+    {
+      "col": 6,
+      "row": 4,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 17,
+      "charclass": "NONE",
+      "abshp": 12
+    },
+    {
+      "col": 6,
+      "row": 2,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 17,
+      "charclass": "NONE",
+      "abshp": 12
+    },
+    {
+      "col": 8,
+      "row": 1,
+      "weapon1": 12,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    },
+    {
+      "col": 8,
+      "row": 5,
+      "weapon1": 12,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    },
+    {
+      "col": 9,
+      "row": 3,
+      "weapon1": 17,
+      "head": 11,
+      "armor": 11,
+      "charclass": "NONE",
+      "abshp": 15
+    }
+  ],
+  "55": [
+    {
+      "col": 5,
+      "row": 2,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 18,
+      "charclass": "CQB",
+      "abshp": 18
+    },
+    {
+      "col": 7,
+      "row": 4,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 18,
+      "charclass": "CQB",
+      "abshp": 18
+    },
+    {
+      "col": 8,
+      "row": 3,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 18,
+      "charclass": "CQB",
+      "abshp": 18
+    }
+  ],
+  "56": [
+    {
+      "col": 5,
+      "row": 2,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 17,
+      "charclass": "NONE",
+      "abshp": 12
+    },
+    {
+      "col": 5,
+      "row": 4,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 17,
+      "charclass": "NONE",
+      "abshp": 12
+    },
+    {
+      "col": 8,
+      "row": 1,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 18,
+      "charclass": "CQB",
+      "abshp": 18
+    },
+    {
+      "col": 8,
+      "row": 5,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 18,
+      "charclass": "CQB",
+      "abshp": 18
+    },
+    {
+      "col": 9,
+      "row": 3,
+      "weapon1": 12,
+      "head": 11,
+      "armor": 11,
+      "charclass": "NONE",
+      "abshp": 15
+    }
+  ],
+  "58": [
+    {
+      "col": 5,
+      "row": 2,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 17,
+      "charclass": "NONE",
+      "abshp": 12
+    },
+    {
+      "col": 6,
+      "row": 3,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 17,
+      "charclass": "NONE",
+      "abshp": 12
+    },
+    {
+      "col": 6,
+      "row": 1,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 17,
+      "charclass": "NONE",
+      "abshp": 12
+    },
+    {
+      "col": 6,
+      "row": 4,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 17,
+      "charclass": "NONE",
+      "abshp": 12
+    },
+    {
+      "col": 7,
+      "row": 5,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 16,
+      "charclass": "NONE",
+      "abshp": 12
+    },
+    {
+      "col": 7,
+      "row": 2,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 17,
+      "charclass": "NONE",
+      "abshp": 12
+    },
+    {
+      "col": 8,
+      "row": 4,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 17,
+      "charclass": "NONE",
+      "abshp": 12
+    },
+    {
+      "col": 10,
+      "row": 0,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 17,
+      "charclass": "NONE",
+      "abshp": 12
+    },
+    {
+      "col": 10,
+      "row": 2,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 17,
+      "charclass": "NONE",
+      "abshp": 12
+    },
+    {
+      "col": 9,
+      "row": 1,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 16,
+      "charclass": "NONE",
+      "abshp": 12
+    }
+  ],
+  "60": [
+    {
+      "col": 7,
+      "row": 1,
+      "weapon1": 17,
+      "head": 18,
+      "armor": 11,
+      "charclass": "NONE",
+      "abshp": 18
+    },
+    {
+      "col": 7,
+      "row": 5,
+      "weapon1": 17,
+      "head": 18,
+      "armor": 11,
+      "charclass": "NONE",
+      "abshp": 18
+    },
+    {
+      "col": 8,
+      "row": 2,
+      "weapon1": 18,
+      "head": 11,
+      "armor": 11,
+      "charclass": "NONE",
+      "abshp": 10
+    },
+    {
+      "col": 8,
+      "row": 4,
+      "weapon1": 18,
+      "head": 11,
+      "armor": 11,
+      "charclass": "NONE",
+      "abshp": 10
+    },
+    {
+      "col": 9,
+      "row": 3,
+      "weapon1": 18,
+      "head": 11,
+      "armor": 11,
+      "charclass": "NONE",
+      "abshp": 10
+    }
+  ],
+  "62": [
+    {
+      "col": 6,
+      "row": 1,
+      "weapon1": 12,
+      "head": 18,
+      "armor": 10,
+      "charclass": "CQB",
+      "abshp": 24
+    },
+    {
+      "col": 6,
+      "row": 4,
+      "weapon1": 12,
+      "head": 18,
+      "armor": 10,
+      "charclass": "CQB",
+      "abshp": 24
+    },
+    {
+      "col": 9,
+      "row": 1,
+      "weapon1": 12,
+      "head": 18,
+      "armor": 11,
+      "charclass": "CQB",
+      "abshp": 24
+    },
+    {
+      "col": 9,
+      "row": 4,
+      "weapon1": 12,
+      "head": 18,
+      "armor": 11,
+      "charclass": "CQB",
+      "abshp": 24
+    }
+  ],
+  "65": [
+    {
+      "col": 6,
+      "row": 1,
+      "weapon1": 4,
+      "head": 18,
+      "armor": 10,
+      "charclass": "CQB",
+      "abshp": 18
+    },
+    {
+      "col": 7,
+      "row": 3,
+      "weapon1": 5,
+      "head": 18,
+      "armor": 10,
+      "charclass": "CQB",
+      "abshp": 18
+    },
+    {
+      "col": 9,
+      "row": 1,
+      "weapon1": 4,
+      "head": 18,
+      "armor": 11,
+      "charclass": "CQB",
+      "abshp": 18
+    },
+    {
+      "col": 10,
+      "row": 3,
+      "weapon1": 5,
+      "head": 18,
+      "armor": 11,
+      "charclass": "CQB",
+      "abshp": 18
+    },
+    {
+      "col": 6,
+      "row": 5,
+      "weapon1": 18,
+      "head": 11,
+      "armor": 10,
+      "charclass": "Assault",
+      "abshp": 10
+    },
+    {
+      "col": 10,
+      "row": 5,
+      "weapon1": 18,
+      "head": 11,
+      "armor": 10,
+      "charclass": "Assault",
+      "abshp": 10
+    }
+  ],
+  "66": [
+    {
+      "col": 5,
+      "row": 2,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 18,
+      "charclass": "NONE",
+      "abshp": 18
+    },
+    {
+      "col": 6,
+      "row": 3,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 18,
+      "charclass": "NONE",
+      "abshp": 18
+    },
+    {
+      "col": 7,
+      "row": 1,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 18,
+      "charclass": "NONE",
+      "abshp": 18
+    },
+    {
+      "col": 9,
+      "row": 4,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 11,
+      "charclass": "NONE",
+      "abshp": 18
+    },
+    {
+      "col": 8,
+      "row": 5,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 11,
+      "charclass": "NONE",
+      "abshp": 18
+    }
+  ],
+  "68": [
+    {
+      "col": 5,
+      "row": 3,
+      "weapon1": 5,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    },
+    {
+      "col": 6,
+      "row": 4,
+      "weapon1": 4,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    },
+    {
+      "col": 6,
+      "row": 2,
+      "weapon1": 4,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    },
+    {
+      "col": 7,
+      "row": 5,
+      "weapon1": 5,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    },
+    {
+      "col": 10,
+      "row": 3,
+      "weapon1": 18,
+      "head": 18,
+      "armor": 11,
+      "charclass": "NONE",
+      "abshp": 18
+    },
+    {
+      "col": 8,
+      "row": 4,
+      "weapon1": 17,
+      "head": 18,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 18
+    },
+    {
+      "col": 9,
+      "row": 1,
+      "weapon1": 17,
+      "head": 18,
+      "armor": 11,
+      "charclass": "NONE",
+      "abshp": 18
+    }
+  ],
+  "71": {
+    "$ref": "jesusdata"
+  },
+  "73": [
+    {
+      "col": 6,
+      "row": 4,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 17,
+      "charclass": "NONE",
+      "abshp": 12
+    },
+    {
+      "col": 5,
+      "row": 5,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 16,
+      "charclass": "NONE",
+      "abshp": 12
+    },
+    {
+      "col": 5,
+      "row": 3,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 17,
+      "charclass": "NONE",
+      "abshp": 12
+    },
+    {
+      "col": 8,
+      "row": 0,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 17,
+      "charclass": "NONE",
+      "abshp": 12
+    },
+    {
+      "col": 10,
+      "row": 4,
+      "weapon1": 18,
+      "head": 18,
+      "armor": 11,
+      "charclass": "NONE",
+      "abshp": 18
+    },
+    {
+      "col": 7,
+      "row": 5,
+      "weapon1": 17,
+      "head": 18,
+      "armor": 11,
+      "charclass": "NONE",
+      "abshp": 18
+    },
+    {
+      "col": 9,
+      "row": 2,
+      "weapon1": 17,
+      "head": 18,
+      "armor": 11,
+      "charclass": "NONE",
+      "abshp": 18
+    }
+  ],
+  "76": [
+    {
+      "col": 9,
+      "row": 2,
+      "weapon1": 20,
+      "head": 12,
+      "armor": 12,
+      "charclass": "Heavy",
+      "abshp": 16
+    },
+    {
+      "col": 5,
+      "row": 4,
+      "weapon1": 5,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    },
+    {
+      "col": 5,
+      "row": 1,
+      "weapon1": 5,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    },
+    {
+      "col": 6,
+      "row": 5,
+      "weapon1": 18,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    },
+    {
+      "col": 6,
+      "row": 0,
+      "weapon1": 18,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    }
+  ],
+  "80": [
+    {
+      "col": 5,
+      "row": 4,
+      "weapon1": 5,
+      "head": 12,
+      "armor": 12,
+      "charclass": "CQB",
+      "abshp": 16
+    },
+    {
+      "col": 5,
+      "row": 1,
+      "weapon1": 5,
+      "head": 12,
+      "armor": 12,
+      "charclass": "CQB",
+      "abshp": 16
+    },
+    {
+      "col": 6,
+      "row": 5,
+      "weapon1": 18,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    },
+    {
+      "col": 6,
+      "row": 0,
+      "weapon1": 18,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    },
+    {
+      "col": 9,
+      "row": 5,
+      "weapon1": 18,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    },
+    {
+      "col": 9,
+      "row": 0,
+      "weapon1": 18,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    },
+    {
+      "col": 10,
+      "row": 2,
+      "weapon1": 19,
+      "head": 9,
+      "armor": 12,
+      "charclass": "Heavy",
+      "abshp": 32
+    }
+  ],
+  "89": [
+    {
+      "col": 5,
+      "row": 4,
+      "weapon1": 5,
+      "head": 12,
+      "armor": 12,
+      "charclass": "CQB",
+      "abshp": 16
+    },
+    {
+      "col": 5,
+      "row": 1,
+      "weapon1": 5,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    },
+    {
+      "col": 6,
+      "row": 5,
+      "weapon1": 18,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    },
+    {
+      "col": 6,
+      "row": 0,
+      "weapon1": 18,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    },
+    {
+      "col": 8,
+      "row": 1,
+      "weapon1": 5,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    },
+    {
+      "col": 9,
+      "row": 5,
+      "weapon1": 18,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    },
+    {
+      "col": 9,
+      "row": 0,
+      "weapon1": 18,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    },
+    {
+      "col": 10,
+      "row": 2,
+      "weapon1": 19,
+      "head": 12,
+      "armor": 12,
+      "charclass": "Heavy",
+      "abshp": 16
+    }
+  ],
+  "91": [
+    {
+      "col": 5,
+      "row": 3,
+      "weapon1": 4,
+      "head": 12,
+      "armor": 6,
+      "charclass": "CQB",
+      "abshp": 12
+    },
+    {
+      "col": 5,
+      "row": 5,
+      "weapon1": 4,
+      "head": 12,
+      "armor": 6,
+      "charclass": "CQB",
+      "abshp": 12
+    },
+    {
+      "col": 5,
+      "row": 1,
+      "weapon1": 5,
+      "head": 12,
+      "armor": 6,
+      "charclass": "CQB",
+      "abshp": 12
+    },
+    {
+      "col": 6,
+      "row": 0,
+      "weapon1": 18,
+      "head": 12,
+      "armor": 12,
+      "charclass": "Assault",
+      "abshp": 16
+    },
+    {
+      "col": 8,
+      "row": 3,
+      "weapon1": 4,
+      "head": 12,
+      "armor": 6,
+      "charclass": "CQB",
+      "abshp": 12
+    },
+    {
+      "col": 8,
+      "row": 5,
+      "weapon1": 4,
+      "head": 12,
+      "armor": 6,
+      "charclass": "CQB",
+      "abshp": 12
+    },
+    {
+      "col": 8,
+      "row": 1,
+      "weapon1": 5,
+      "head": 12,
+      "armor": 6,
+      "charclass": "CQB",
+      "abshp": 12
+    },
+    {
+      "col": 9,
+      "row": 0,
+      "weapon1": 19,
+      "head": 9,
+      "armor": 12,
+      "charclass": "Assault",
+      "abshp": 32
+    }
+  ],
+  "93": [
+    {
+      "col": 9,
+      "row": 5,
+      "weapon1": 19,
+      "head": 9,
+      "armor": 12,
+      "charclass": "Heavy",
+      "abshp": 32
+    },
+    {
+      "col": 5,
+      "row": 3,
+      "weapon1": 4,
+      "head": 12,
+      "armor": 6,
+      "charclass": "CQB",
+      "abshp": 12
+    },
+    {
+      "col": 5,
+      "row": 1,
+      "weapon1": 5,
+      "head": 12,
+      "armor": 6,
+      "charclass": "CQB",
+      "abshp": 12
+    },
+    {
+      "col": 7,
+      "row": 1,
+      "weapon1": 17,
+      "head": 12,
+      "armor": 12,
+      "charclass": "Assault",
+      "abshp": 16
+    },
+    {
+      "col": 7,
+      "row": 3,
+      "weapon1": 17,
+      "head": 12,
+      "armor": 12,
+      "charclass": "Assault",
+      "abshp": 16
+    },
+    {
+      "col": 9,
+      "row": 1,
+      "weapon1": 18,
+      "head": 12,
+      "armor": 12,
+      "charclass": "Assault",
+      "abshp": 16
+    },
+    {
+      "col": 9,
+      "row": 3,
+      "weapon1": 18,
+      "head": 12,
+      "armor": 12,
+      "charclass": "Assault",
+      "abshp": 16
+    }
+  ],
+  "95": [
+    {
+      "col": 5,
+      "row": 3,
+      "weapon1": 14,
+      "head": 12,
+      "armor": 19,
+      "charclass": "Heavy",
+      "abshp": 20
+    },
+    {
+      "col": 6,
+      "row": 2,
+      "weapon1": 14,
+      "head": 12,
+      "armor": 19,
+      "charclass": "Heavy",
+      "abshp": 20
+    },
+    {
+      "col": 6,
+      "row": 4,
+      "weapon1": 14,
+      "head": 12,
+      "armor": 19,
+      "charclass": "Heavy",
+      "abshp": 20
+    }
+  ],
+  "97": [
+    {
+      "col": 5,
+      "row": 1,
+      "weapon1": 14,
+      "head": 12,
+      "armor": 12,
+      "charclass": "Heavy",
+      "abshp": 16
+    },
+    {
+      "col": 7,
+      "row": 1,
+      "weapon1": 20,
+      "head": 12,
+      "armor": 12,
+      "charclass": "Heavy",
+      "abshp": 16
+    },
+    {
+      "col": 6,
+      "row": 4,
+      "weapon1": 14,
+      "head": 12,
+      "armor": 12,
+      "charclass": "Heavy",
+      "abshp": 16
+    },
+    {
+      "col": 8,
+      "row": 4,
+      "weapon1": 20,
+      "head": 12,
+      "armor": 12,
+      "charclass": "Heavy",
+      "abshp": 16
+    }
+  ],
+  "100": [
+    {
+      "col": 10,
+      "row": 2,
+      "weapon1": 18,
+      "head": 12,
+      "armor": 12,
+      "charclass": "Assault",
+      "abshp": 16
+    },
+    {
+      "col": 10,
+      "row": 3,
+      "weapon1": 18,
+      "head": 12,
+      "armor": 12,
+      "charclass": "Assault",
+      "abshp": 16
+    },
+    {
+      "col": 5,
+      "row": 2,
+      "weapon1": 15,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    },
+    {
+      "col": 5,
+      "row": 4,
+      "weapon1": 15,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    },
+    {
+      "col": 6,
+      "row": 1,
+      "weapon1": 12,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    },
+    {
+      "col": 6,
+      "row": 3,
+      "weapon1": 12,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    },
+    {
+      "col": 7,
+      "row": 2,
+      "weapon1": 12,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    },
+    {
+      "col": 7,
+      "row": 4,
+      "weapon1": 12,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    },
+    {
+      "col": 8,
+      "row": 1,
+      "weapon1": 18,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    },
+    {
+      "col": 8,
+      "row": 3,
+      "weapon1": 18,
+      "head": 11,
+      "armor": 10,
+      "charclass": "NONE",
+      "abshp": 10
+    }
+  ],
+  "102": [
+    {
+      "col": 9,
+      "row": 1,
+      "weapon1": 20,
+      "head": 12,
+      "armor": 19,
+      "charclass": "Heavy",
+      "abshp": 20
+    },
+    {
+      "col": 9,
+      "row": 3,
+      "weapon1": 20,
+      "head": 12,
+      "armor": 19,
+      "charclass": "Heavy",
+      "abshp": 20
+    },
+    {
+      "col": 5,
+      "row": 1,
+      "weapon1": 3,
+      "head": 4,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 4
+    },
+    {
+      "col": 5,
+      "row": 3,
+      "weapon1": 3,
+      "head": 2,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 4
+    },
+    {
+      "col": 5,
+      "row": 5,
+      "weapon1": 3,
+      "head": 1,
+      "armor": 5,
+      "charclass": "NONE",
+      "abshp": 4
+    },
+    {
+      "col": 6,
+      "row": 0,
+      "weapon1": 4,
+      "head": 1,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 4
+    },
+    {
+      "col": 6,
+      "row": 2,
+      "weapon1": 4,
+      "head": 4,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 4
+    },
+    {
+      "col": 6,
+      "row": 4,
+      "weapon1": 4,
+      "head": 5,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 4
+    },
+    {
+      "col": 7,
+      "row": 1,
+      "weapon1": 12,
+      "head": 2,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 4
+    },
+    {
+      "col": 7,
+      "row": 3,
+      "weapon1": 12,
+      "head": 3,
+      "armor": 1,
+      "charclass": "NONE",
+      "abshp": 4
+    },
+    {
+      "col": 7,
+      "row": 5,
+      "weapon1": 12,
+      "head": 1,
+      "armor": 2,
+      "charclass": "NONE",
+      "abshp": 4
+    }
+  ],
+  "103": [
+    {
+      "col": 9,
+      "row": 0,
+      "weapon1": 21,
+      "head": 12,
+      "armor": 8,
+      "charclass": "Heavy",
+      "abshp": 12
+    },
+    {
+      "col": 9,
+      "row": 5,
+      "weapon1": 21,
+      "head": 12,
+      "armor": 8,
+      "charclass": "Heavy",
+      "abshp": 12
+    },
+    {
+      "col": 5,
+      "row": 2,
+      "weapon1": 5,
+      "head": 12,
+      "armor": 6,
+      "charclass": "CQB",
+      "abshp": 12
+    },
+    {
+      "col": 6,
+      "row": 3,
+      "weapon1": 5,
+      "head": 12,
+      "armor": 6,
+      "charclass": "CQB",
+      "abshp": 12
+    },
+    {
+      "col": 7,
+      "row": 2,
+      "weapon1": 12,
+      "head": 12,
+      "armor": 6,
+      "charclass": "CQB",
+      "abshp": 12
+    },
+    {
+      "col": 7,
+      "row": 4,
+      "weapon1": 12,
+      "head": 12,
+      "armor": 6,
+      "charclass": "CQB",
+      "abshp": 12
+    },
+    {
+      "col": 9,
+      "row": 2,
+      "weapon1": 19,
+      "head": 9,
+      "armor": 12,
+      "charclass": "Heavy",
+      "abshp": 32
+    }
+  ],
+  "104": [
+    {
+      "col": 9,
+      "row": 0,
+      "weapon1": 21,
+      "head": 12,
+      "armor": 8,
+      "charclass": "Heavy",
+      "abshp": 12
+    },
+    {
+      "col": 9,
+      "row": 5,
+      "weapon1": 21,
+      "head": 12,
+      "armor": 8,
+      "charclass": "Heavy",
+      "abshp": 12
+    },
+    {
+      "col": 8,
+      "row": 2,
+      "weapon1": 15,
+      "head": 12,
+      "armor": 19,
+      "charclass": "Heavy",
+      "abshp": 20
+    },
+    {
+      "col": 8,
+      "row": 3,
+      "weapon1": 15,
+      "head": 12,
+      "armor": 19,
+      "charclass": "Heavy",
+      "abshp": 20
+    },
+    {
+      "col": 7,
+      "row": 1,
+      "weapon1": 12,
+      "head": 12,
+      "armor": 6,
+      "charclass": "CQB",
+      "abshp": 12
+    },
+    {
+      "col": 7,
+      "row": 4,
+      "weapon1": 12,
+      "head": 12,
+      "armor": 6,
+      "charclass": "CQB",
+      "abshp": 12
+    }
+  ],
+  "115": [
+    {
+      "col": 5,
+      "row": 3,
+      "weapon1": 15,
+      "head": 12,
+      "armor": 19,
+      "charclass": "Heavy",
+      "abshp": 20
+    },
+    {
+      "col": 8,
+      "row": 1,
+      "weapon1": 20,
+      "head": 12,
+      "armor": 7,
+      "charclass": "Heavy",
+      "abshp": 32
+    },
+    {
+      "col": 9,
+      "row": 5,
+      "weapon1": 20,
+      "head": 12,
+      "armor": 7,
+      "charclass": "Heavy",
+      "abshp": 32
+    }
+  ],
+  "116": [
+    {
+      "col": 5,
+      "row": 1,
+      "weapon1": 12,
+      "head": 12,
+      "armor": 7,
+      "charclass": "CQB",
+      "abshp": 32
+    },
+    {
+      "col": 6,
+      "row": 5,
+      "weapon1": 12,
+      "head": 12,
+      "armor": 7,
+      "charclass": "CQB",
+      "abshp": 32
+    },
+    {
+      "col": 8,
+      "row": 2,
+      "weapon1": 15,
+      "head": 12,
+      "armor": 7,
+      "charclass": "Heavy",
+      "abshp": 32
+    },
+    {
+      "col": 7,
+      "row": 4,
+      "weapon1": 15,
+      "head": 12,
+      "armor": 7,
+      "charclass": "Heavy",
+      "abshp": 32
+    },
+    {
+      "col": 10,
+      "row": 5,
+      "weapon1": 19,
+      "head": 9,
+      "armor": 12,
+      "charclass": "Heavy",
+      "abshp": 32
+    }
+  ],
+  "112": [
+    {
+      "col": 5,
+      "row": 1,
+      "weapon1": 8,
+      "head": 12,
+      "armor": 19,
+      "charclass": "CQB",
+      "abshp": 20
+    },
+    {
+      "col": 7,
+      "row": 1,
+      "weapon1": 13,
+      "head": 12,
+      "armor": 19,
+      "charclass": "CQB",
+      "abshp": 20
+    },
+    {
+      "col": 9,
+      "row": 1,
+      "weapon1": 19,
+      "head": 12,
+      "armor": 7,
+      "charclass": "Heavy",
+      "abshp": 32
+    },
+    {
+      "col": 6,
+      "row": 3,
+      "weapon1": 8,
+      "head": 12,
+      "armor": 19,
+      "charclass": "CQB",
+      "abshp": 20
+    },
+    {
+      "col": 8,
+      "row": 3,
+      "weapon1": 13,
+      "head": 12,
+      "armor": 19,
+      "charclass": "CQB",
+      "abshp": 20
+    },
+    {
+      "col": 10,
+      "row": 3,
+      "weapon1": 19,
+      "head": 12,
+      "armor": 7,
+      "charclass": "Heavy",
+      "abshp": 32
+    }
+  ],
+  "109": [
+    {
+      "col": 5,
+      "row": 1,
+      "weapon1": 4,
+      "head": 12,
+      "armor": 7,
+      "charclass": "CQB",
+      "abshp": 32
+    },
+    {
+      "col": 6,
+      "row": 5,
+      "weapon1": 4,
+      "head": 12,
+      "armor": 7,
+      "charclass": "CQB",
+      "abshp": 32
+    },
+    {
+      "col": 8,
+      "row": 1,
+      "weapon1": 12,
+      "head": 12,
+      "armor": 7,
+      "charclass": "CQB",
+      "abshp": 32
+    },
+    {
+      "col": 9,
+      "row": 5,
+      "weapon1": 12,
+      "head": 12,
+      "armor": 7,
+      "charclass": "CQB",
+      "abshp": 32
+    }
+  ],
+  "107": [
+    {
+      "col": 10,
+      "row": 1,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 12,
+      "charclass": "CQB",
+      "abshp": 64,
+      "scale": 1.5
+    },
+    {
+      "col": 10,
+      "row": 2,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 12,
+      "charclass": "CQB",
+      "abshp": 64,
+      "scale": 1.5
+    },
+    {
+      "col": 10,
+      "row": 3,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 12,
+      "charclass": "CQB",
+      "abshp": 64,
+      "scale": 1.5
+    },
+    {
+      "col": 10,
+      "row": 4,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 12,
+      "charclass": "CQB",
+      "abshp": 64,
+      "scale": 1.5
+    }
+  ],
+  "121": [
+    {
+      "col": 5,
+      "row": 2,
+      "weapon1": 8,
+      "head": 12,
+      "armor": 6,
+      "charclass": "CQB",
+      "abshp": 12
+    },
+    {
+      "col": 6,
+      "row": 3,
+      "weapon1": 8,
+      "head": 12,
+      "armor": 6,
+      "charclass": "CQB",
+      "abshp": 12
+    },
+    {
+      "col": 6,
+      "row": 1,
+      "weapon1": 8,
+      "head": 12,
+      "armor": 6,
+      "charclass": "CQB",
+      "abshp": 12
+    },
+    {
+      "col": 7,
+      "row": 0,
+      "weapon1": 12,
+      "head": 12,
+      "armor": 6,
+      "charclass": "CQB",
+      "abshp": 12
+    },
+    {
+      "col": 7,
+      "row": 5,
+      "weapon1": 12,
+      "head": 12,
+      "armor": 6,
+      "charclass": "CQB",
+      "abshp": 12
+    },
+    {
+      "col": 8,
+      "row": 2,
+      "weapon1": 8,
+      "head": 12,
+      "armor": 6,
+      "charclass": "CQB",
+      "abshp": 12
+    },
+    {
+      "col": 9,
+      "row": 3,
+      "weapon1": 8,
+      "head": 12,
+      "armor": 6,
+      "charclass": "CQB",
+      "abshp": 12
+    },
+    {
+      "col": 9,
+      "row": 1,
+      "weapon1": 8,
+      "head": 12,
+      "armor": 6,
+      "charclass": "CQB",
+      "abshp": 12
+    },
+    {
+      "col": 10,
+      "row": 0,
+      "weapon1": 12,
+      "head": 12,
+      "armor": 6,
+      "charclass": "CQB",
+      "abshp": 12
+    },
+    {
+      "col": 10,
+      "row": 5,
+      "weapon1": 12,
+      "head": 12,
+      "armor": 6,
+      "charclass": "CQB",
+      "abshp": 12
+    }
+  ],
+  "130": [
+    {
+      "col": 6,
+      "row": 3,
+      "weapon1": 4,
+      "head": 16,
+      "armor": 20,
+      "charclass": "CQB",
+      "abshp": 32
+    },
+    {
+      "col": 5,
+      "row": 2,
+      "weapon1": 15,
+      "head": 12,
+      "armor": 7,
+      "charclass": "Heavy",
+      "abshp": 12
+    },
+    {
+      "col": 7,
+      "row": 4,
+      "weapon1": 12,
+      "head": 12,
+      "armor": 6,
+      "charclass": "CQB",
+      "abshp": 12
+    },
+    {
+      "col": 7,
+      "row": 2,
+      "weapon1": 12,
+      "head": 12,
+      "armor": 6,
+      "charclass": "CQB",
+      "abshp": 12
+    },
+    {
+      "col": 9,
+      "row": 3,
+      "weapon1": 17,
+      "head": 12,
+      "armor": 6,
+      "charclass": "Assault",
+      "abshp": 12
+    }
+  ],
+  "131": [
+    {
+      "col": 0,
+      "row": 3,
+      "weapon1": 4,
+      "head": 16,
+      "armor": 20,
+      "charclass": "CQB",
+      "abshp": 32
+    },
+    {
+      "col": 7,
+      "row": 4,
+      "weapon1": 15,
+      "head": 12,
+      "armor": 7,
+      "charclass": "Heavy",
+      "abshp": 12
+    },
+    {
+      "col": 8,
+      "row": 0,
+      "weapon1": 12,
+      "head": 12,
+      "armor": 6,
+      "charclass": "CQB",
+      "abshp": 12
+    },
+    {
+      "col": 9,
+      "row": 1,
+      "weapon1": 18,
+      "head": 12,
+      "armor": 6,
+      "charclass": "Assault",
+      "abshp": 12
+    },
+    {
+      "col": 9,
+      "row": 5,
+      "weapon1": 18,
+      "head": 12,
+      "armor": 6,
+      "charclass": "Assault",
+      "abshp": 12
+    }
+  ],
+  "133": [
+    {
+      "col": 6,
+      "row": 3,
+      "weapon1": 1,
+      "head": 16,
+      "armor": 17,
+      "charclass": "CQB",
+      "abshp": 16
+    },
+    {
+      "col": 6,
+      "row": 1,
+      "weapon1": 14,
+      "head": 12,
+      "armor": 6,
+      "charclass": "CQB",
+      "abshp": 12
+    },
+    {
+      "col": 7,
+      "row": 1,
+      "weapon1": 18,
+      "head": 12,
+      "armor": 6,
+      "charclass": "Assault",
+      "abshp": 12
+    },
+    {
+      "col": 7,
+      "row": 4,
+      "weapon1": 18,
+      "head": 12,
+      "armor": 6,
+      "charclass": "Assault",
+      "abshp": 12
+    },
+    {
+      "col": 8,
+      "row": 3,
+      "weapon1": 18,
+      "head": 12,
+      "armor": 7,
+      "charclass": "Assault",
+      "abshp": 32
+    }
+  ],
+  "135": [
+    {
+      "col": 7,
+      "row": 2,
+      "weapon1": 1,
+      "head": 16,
+      "armor": 17,
+      "charclass": "CQB",
+      "abshp": 16
+    },
+    {
+      "col": 7,
+      "row": 4,
+      "weapon1": 4,
+      "head": 16,
+      "armor": 20,
+      "charclass": "CQB",
+      "abshp": 32
+    },
+    {
+      "col": 9,
+      "row": 2,
+      "weapon1": 19,
+      "head": 12,
+      "armor": 7,
+      "charclass": "CQB",
+      "abshp": 32
+    },
+    {
+      "col": 9,
+      "row": 4,
+      "weapon1": 19,
+      "head": 12,
+      "armor": 7,
+      "charclass": "CQB",
+      "abshp": 32
+    }
+  ],
+  "136": [
+    {
+      "col": 5,
+      "row": 3,
+      "weapon1": 1,
+      "head": 16,
+      "armor": 17,
+      "charclass": "CQB",
+      "abshp": 16
+    },
+    {
+      "col": 7,
+      "row": 3,
+      "weapon1": 4,
+      "head": 16,
+      "armor": 20,
+      "charclass": "CQB",
+      "abshp": 32
+    },
+    {
+      "col": 9,
+      "row": 5,
+      "weapon1": 4,
+      "head": 16,
+      "armor": 20,
+      "charclass": "CQB",
+      "abshp": 32
+    },
+    {
+      "col": 9,
+      "row": 3,
+      "weapon1": 1,
+      "head": 16,
+      "armor": 17,
+      "charclass": "CQB",
+      "abshp": 16
+    },
+    {
+      "col": 9,
+      "row": 1,
+      "weapon1": 4,
+      "head": 16,
+      "armor": 20,
+      "charclass": "CQB",
+      "abshp": 32
+    }
+  ],
+  "138": [
+    {
+      "col": 6,
+      "row": 4,
+      "weapon1": 12,
+      "head": 16,
+      "armor": 11,
+      "charclass": "CQB",
+      "abshp": 16
+    },
+    {
+      "col": 9,
+      "row": 2,
+      "weapon1": 12,
+      "head": 16,
+      "armor": 11,
+      "charclass": "CQB",
+      "abshp": 16
+    }
+  ],
+  "139": [
+    {
+      "col": 5,
+      "row": 2,
+      "weapon1": 12,
+      "head": 16,
+      "armor": 11,
+      "charclass": "CQB",
+      "abshp": 16
+    },
+    {
+      "col": 7,
+      "row": 0,
+      "weapon1": 12,
+      "head": 16,
+      "armor": 11,
+      "charclass": "CQB",
+      "abshp": 16
+    },
+    {
+      "col": 9,
+      "row": 1,
+      "weapon1": 20,
+      "head": 12,
+      "armor": 12,
+      "charclass": "Heavy",
+      "abshp": 16
+    },
+    {
+      "col": 9,
+      "row": 5,
+      "weapon1": 20,
+      "head": 12,
+      "armor": 12,
+      "charclass": "Heavy",
+      "abshp": 16
+    },
+    {
+      "col": 10,
+      "row": 3,
+      "weapon1": 21,
+      "head": 12,
+      "armor": 8,
+      "charclass": "Heavy",
+      "abshp": 12
+    }
+  ],
+  "141": [
+    {
+      "col": 5,
+      "row": 3,
+      "weapon1": 4,
+      "head": 16,
+      "armor": 20,
+      "charclass": "CQB",
+      "abshp": 32
+    },
+    {
+      "col": 6,
+      "row": 5,
+      "weapon1": 15,
+      "head": 12,
+      "armor": 6,
+      "charclass": "Heavy",
+      "abshp": 12
+    },
+    {
+      "col": 6,
+      "row": 1,
+      "weapon1": 12,
+      "head": 12,
+      "armor": 6,
+      "charclass": "Assault",
+      "abshp": 12
+    },
+    {
+      "col": 7,
+      "row": 3,
+      "weapon1": 21,
+      "head": 12,
+      "armor": 8,
+      "charclass": "Heavy",
+      "abshp": 12
+    },
+    {
+      "col": 8,
+      "row": 2,
+      "weapon1": 4,
+      "head": 16,
+      "armor": 20,
+      "charclass": "CQB",
+      "abshp": 32
+    },
+    {
+      "col": 9,
+      "row": 0,
+      "weapon1": 11,
+      "head": 12,
+      "armor": 6,
+      "charclass": "Assault",
+      "abshp": 12
+    },
+    {
+      "col": 9,
+      "row": 4,
+      "weapon1": 14,
+      "head": 12,
+      "armor": 6,
+      "charclass": "Heavy",
+      "abshp": 12
+    },
+    {
+      "col": 10,
+      "row": 2,
+      "weapon1": 21,
+      "head": 12,
+      "armor": 8,
+      "charclass": "Heavy",
+      "abshp": 12
+    }
+  ],
+  "142": [
+    {
+      "col": 5,
+      "row": 2,
+      "weapon1": 4,
+      "head": 16,
+      "armor": 20,
+      "charclass": "CQB",
+      "abshp": 32
+    },
+    {
+      "col": 6,
+      "row": 4,
+      "weapon1": 4,
+      "head": 16,
+      "armor": 20,
+      "charclass": "CQB",
+      "abshp": 32
+    },
+    {
+      "col": 8,
+      "row": 3,
+      "weapon1": 1,
+      "head": 16,
+      "armor": 17,
+      "charclass": "CQB",
+      "abshp": 16
+    },
+    {
+      "col": 7,
+      "row": 2,
+      "weapon1": 15,
+      "head": 12,
+      "armor": 7,
+      "charclass": "Heavy",
+      "abshp": 32
+    },
+    {
+      "col": 9,
+      "row": 4,
+      "weapon1": 15,
+      "head": 12,
+      "armor": 7,
+      "charclass": "Heavy",
+      "abshp": 32
+    },
+    {
+      "col": 9,
+      "row": 0,
+      "weapon1": 21,
+      "head": 12,
+      "armor": 8,
+      "charclass": "Heavy",
+      "abshp": 12
+    },
+    {
+      "col": 10,
+      "row": 3,
+      "weapon1": 12,
+      "head": 16,
+      "armor": 11,
+      "charclass": "CQB",
+      "abshp": 16
+    }
+  ],
+  "153": [
+    {
+      "col": 5,
+      "row": 2,
+      "weapon1": 1,
+      "head": 16,
+      "armor": 17,
+      "charclass": "CQB",
+      "abshp": 16
+    },
+    {
+      "col": 8,
+      "row": 3,
+      "weapon1": 1,
+      "head": 16,
+      "armor": 17,
+      "charclass": "CQB",
+      "abshp": 16
+    },
+    {
+      "col": 7,
+      "row": 2,
+      "weapon1": 12,
+      "head": 11,
+      "armor": 10,
+      "charclass": "CQB",
+      "abshp": 32,
+      "scale": 1.25
+    },
+    {
+      "col": 6,
+      "row": 1,
+      "weapon1": 12,
+      "head": 11,
+      "armor": 10,
+      "charclass": "CQB",
+      "abshp": 32,
+      "scale": 1.25
+    }
+  ],
+  "152": [
+    {
+      "col": 5,
+      "row": 3,
+      "weapon1": 1,
+      "head": 16,
+      "armor": 17,
+      "charclass": "CQB",
+      "abshp": 16
+    },
+    {
+      "col": 6,
+      "row": 4,
+      "weapon1": 15,
+      "head": 12,
+      "armor": 6,
+      "charclass": "Heavy",
+      "abshp": 12
+    },
+    {
+      "col": 6,
+      "row": 2,
+      "weapon1": 12,
+      "head": 12,
+      "armor": 6,
+      "charclass": "Assault",
+      "abshp": 12
+    },
+    {
+      "col": 7,
+      "row": 3,
+      "weapon1": 21,
+      "head": 12,
+      "armor": 8,
+      "charclass": "Heavy",
+      "abshp": 12
+    },
+    {
+      "col": 8,
+      "row": 2,
+      "weapon1": 1,
+      "head": 16,
+      "armor": 17,
+      "charclass": "CQB",
+      "abshp": 16
+    },
+    {
+      "col": 9,
+      "row": 1,
+      "weapon1": 11,
+      "head": 12,
+      "armor": 6,
+      "charclass": "Assault",
+      "abshp": 12
+    },
+    {
+      "col": 9,
+      "row": 3,
+      "weapon1": 14,
+      "head": 12,
+      "armor": 6,
+      "charclass": "Heavy",
+      "abshp": 12
+    },
+    {
+      "col": 10,
+      "row": 2,
+      "weapon1": 21,
+      "head": 12,
+      "armor": 8,
+      "charclass": "Heavy",
+      "abshp": 12
+    }
+  ],
+  "150": {
+    "$ref": "trickydata"
+  },
+  "147": [
+    {
+      "col": 7,
+      "row": 1,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 20,
+      "charclass": "CQB",
+      "abshp": 12,
+      "scale": 0.5
+    },
+    {
+      "col": 7,
+      "row": 4,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 20,
+      "charclass": "CQB",
+      "abshp": 12,
+      "scale": 0.5
+    },
+    {
+      "col": 8,
+      "row": 1,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 20,
+      "charclass": "CQB",
+      "abshp": 12,
+      "scale": 0.5
+    },
+    {
+      "col": 8,
+      "row": 4,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 20,
+      "charclass": "CQB",
+      "abshp": 12,
+      "scale": 0.5
+    },
+    {
+      "col": 9,
+      "row": 2,
+      "weapon1": 19,
+      "head": 18,
+      "armor": 11,
+      "charclass": "CQB",
+      "abshp": 12,
+      "scale": 0.5
+    },
+    {
+      "col": 9,
+      "row": 3,
+      "weapon1": 19,
+      "head": 18,
+      "armor": 11,
+      "charclass": "CQB",
+      "abshp": 12,
+      "scale": 0.5
+    }
+  ],
+  "124": [
+    {
+      "col": 5,
+      "row": 1,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 12,
+      "charclass": "CQB",
+      "abshp": 62,
+      "scale": 1.5
+    },
+    {
+      "col": 7,
+      "row": 4,
+      "weapon1": 16,
+      "head": 12,
+      "armor": 7,
+      "charclass": "Heavy",
+      "abshp": 20
+    },
+    {
+      "col": 9,
+      "row": 0,
+      "weapon1": 20,
+      "head": 12,
+      "armor": 7,
+      "charclass": "Heavy",
+      "abshp": 32
+    },
+    {
+      "col": 9,
+      "row": 5,
+      "weapon1": 20,
+      "head": 12,
+      "armor": 7,
+      "charclass": "Heavy",
+      "abshp": 32
+    }
+  ],
+  "125": [
+    {
+      "col": 5,
+      "row": 2,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 12,
+      "charclass": "CQB",
+      "abshp": 62,
+      "scale": 1.5
+    },
+    {
+      "col": 6,
+      "row": 0,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 12,
+      "charclass": "CQB",
+      "abshp": 62,
+      "scale": 1.5
+    },
+    {
+      "col": 6,
+      "row": 4,
+      "weapon1": 15,
+      "head": 11,
+      "armor": 10,
+      "charclass": "Heavy",
+      "abshp": 32,
+      "scale": 1.25
+    },
+    {
+      "col": 7,
+      "row": 0,
+      "weapon1": 12,
+      "head": 11,
+      "armor": 10,
+      "charclass": "CQB",
+      "abshp": 32,
+      "scale": 1.25
+    },
+    {
+      "col": 7,
+      "row": 5,
+      "weapon1": 12,
+      "head": 11,
+      "armor": 10,
+      "charclass": "CQB",
+      "abshp": 32,
+      "scale": 1.25
+    },
+    {
+      "col": 8,
+      "row": 2,
+      "weapon1": 21,
+      "head": 9,
+      "armor": 12,
+      "charclass": "Heavy",
+      "abshp": 32
+    },
+    {
+      "col": 9,
+      "row": 4,
+      "weapon1": 20,
+      "head": 9,
+      "armor": 12,
+      "charclass": "Heavy",
+      "abshp": 32
+    }
+  ],
+  "127": [
+    {
+      "col": 7,
+      "row": 0,
+      "weapon1": 1,
+      "head": 18,
+      "armor": 12,
+      "charclass": "CQB",
+      "abshp": 62,
+      "scale": 1.5
+    },
+    {
+      "col": 6,
+      "row": 1,
+      "weapon1": 15,
+      "head": 11,
+      "armor": 10,
+      "charclass": "Heavy",
+      "abshp": 32,
+      "scale": 1.25
+    },
+    {
+      "col": 5,
+      "row": 2,
+      "weapon1": 12,
+      "head": 16,
+      "armor": 11,
+      "charclass": "CQB",
+      "abshp": 16
+    },
+    {
+      "col": 7,
+      "row": 4,
+      "weapon1": 12,
+      "head": 16,
+      "armor": 11,
+      "charclass": "CQB",
+      "abshp": 16
+    },
+    {
+      "col": 8,
+      "row": 2,
+      "weapon1": 21,
+      "head": 12,
+      "armor": 8,
+      "charclass": "Heavy",
+      "abshp": 32
+    },
+    {
+      "col": 9,
+      "row": 4,
+      "weapon1": 21,
+      "head": 12,
+      "armor": 8,
+      "charclass": "Heavy",
+      "abshp": 32
+    }
+  ],
+  "128": [
+    {
+      "col": 5,
+      "row": 1,
+      "weapon1": 15,
+      "head": 18,
+      "armor": 7,
+      "charclass": "Heavy",
+      "abshp": 62,
+      "scale": 1.5
+    },
+    {
+      "col": 6,
+      "row": 3,
+      "weapon1": 15,
+      "head": 18,
+      "armor": 7,
+      "charclass": "Heavy",
+      "abshp": 62,
+      "scale": 1.5
+    },
+    {
+      "col": 5,
+      "row": 5,
+      "weapon1": 15,
+      "head": 18,
+      "armor": 7,
+      "charclass": "Heavy",
+      "abshp": 62,
+      "scale": 1.5
+    },
+    {
+      "col": 7,
+      "row": 2,
+      "weapon1": 17,
+      "head": 12,
+      "armor": 7,
+      "charclass": "CQB",
+      "abshp": 32
+    },
+    {
+      "col": 7,
+      "row": 4,
+      "weapon1": 17,
+      "head": 12,
+      "armor": 7,
+      "charclass": "CQB",
+      "abshp": 32
+    },
+    {
+      "col": 9,
+      "row": 0,
+      "weapon1": 19,
+      "head": 11,
+      "armor": 15,
+      "charclass": "Heavy",
+      "abshp": 48
+    },
+    {
+      "col": 10,
+      "row": 3,
+      "weapon1": 19,
+      "head": 11,
+      "armor": 15,
+      "charclass": "Heavy",
+      "abshp": 48
+    },
+    {
+      "col": 9,
+      "row": 5,
+      "weapon1": 19,
+      "head": 11,
+      "armor": 15,
+      "charclass": "Heavy",
+      "abshp": 48
+    }
+  ],
+  "155": [
+    {
+      "col": 5,
+      "row": 3,
+      "weapon1": 1,
+      "head": 16,
+      "armor": 17,
+      "charclass": "CQB",
+      "abshp": 16
+    },
+    {
+      "col": 5,
+      "row": 1,
+      "weapon1": 4,
+      "head": 16,
+      "armor": 20,
+      "charclass": "CQB",
+      "abshp": 32
+    },
+    {
+      "col": 6,
+      "row": 2,
+      "weapon1": 1,
+      "head": 16,
+      "armor": 17,
+      "charclass": "CQB",
+      "abshp": 16
+    },
+    {
+      "col": 7,
+      "row": 3,
+      "weapon1": 4,
+      "head": 16,
+      "armor": 20,
+      "charclass": "CQB",
+      "abshp": 32
+    },
+    {
+      "col": 8,
+      "row": 4,
+      "weapon1": 1,
+      "head": 16,
+      "armor": 17,
+      "charclass": "CQB",
+      "abshp": 16
+    },
+    {
+      "col": 9,
+      "row": 5,
+      "weapon1": 1,
+      "head": 16,
+      "armor": 17,
+      "charclass": "CQB",
+      "abshp": 16
+    },
+    {
+      "col": 9,
+      "row": 3,
+      "weapon1": 1,
+      "head": 16,
+      "armor": 17,
+      "charclass": "CQB",
+      "abshp": 16
+    }
+  ],
+  "156": [
+    {
+      "col": 0,
+      "row": 1,
+      "weapon1": 4,
+      "head": 16,
+      "armor": 20,
+      "charclass": "CQB",
+      "abshp": 32
+    },
+    {
+      "col": 0,
+      "row": 5,
+      "weapon1": 4,
+      "head": 16,
+      "armor": 20,
+      "charclass": "CQB",
+      "abshp": 32
+    },
+    {
+      "col": 9,
+      "row": 2,
+      "weapon1": 15,
+      "head": 12,
+      "armor": 19,
+      "charclass": "Heavy",
+      "abshp": 20
+    },
+    {
+      "col": 9,
+      "row": 4,
+      "weapon1": 15,
+      "head": 12,
+      "armor": 19,
+      "charclass": "Heavy",
+      "abshp": 20
+    }
+  ],
+  "157": [
+    {
+      "col": 5,
+      "row": 3,
+      "weapon1": 12,
+      "head": 12,
+      "armor": 19,
+      "charclass": "CQB",
+      "abshp": 20
+    },
+    {
+      "col": 5,
+      "row": 1,
+      "weapon1": 12,
+      "head": 12,
+      "armor": 19,
+      "charclass": "CQB",
+      "abshp": 20
+    },
+    {
+      "col": 6,
+      "row": 2,
+      "weapon1": 1,
+      "head": 16,
+      "armor": 17,
+      "charclass": "CQB",
+      "abshp": 16
+    },
+    {
+      "col": 10,
+      "row": 1,
+      "weapon1": 19,
+      "head": 9,
+      "armor": 12,
+      "charclass": "Heavy",
+      "abshp": 32
+    },
+    {
+      "col": 10,
+      "row": 3,
+      "weapon1": 4,
+      "head": 16,
+      "armor": 20,
+      "charclass": "CQB",
+      "abshp": 32
+    },
+    {
+      "col": 8,
+      "row": 1,
+      "weapon1": 1,
+      "head": 16,
+      "armor": 17,
+      "charclass": "Heavy",
+      "abshp": 16
+    },
+    {
+      "col": 8,
+      "row": 3,
+      "weapon1": 19,
+      "head": 9,
+      "armor": 12,
+      "charclass": "Heavy",
+      "abshp": 32
+    }
+  ],
+  "166": [
+    {
+      "col": 9,
+      "row": 0,
+      "weapon1": 14,
+      "head": 11,
+      "armor": 11,
+      "charclass": "CQB",
+      "abshp": 20
+    },
+    {
+      "col": 9,
+      "row": 1,
+      "weapon1": 14,
+      "head": 11,
+      "armor": 11,
+      "charclass": "CQB",
+      "abshp": 20
+    },
+    {
+      "col": 9,
+      "row": 2,
+      "weapon1": 12,
+      "head": 11,
+      "armor": 11,
+      "charclass": "NONE",
+      "abshp": 20
+    },
+    {
+      "col": 9,
+      "row": 3,
+      "weapon1": 12,
+      "head": 11,
+      "armor": 11,
+      "charclass": "NONE",
+      "abshp": 20
+    },
+    {
+      "col": 9,
+      "row": 4,
+      "weapon1": 19,
+      "head": 12,
+      "armor": 7,
+      "charclass": "CQB",
+      "abshp": 20
+    },
+    {
+      "col": 9,
+      "row": 5,
+      "weapon1": 19,
+      "head": 12,
+      "armor": 7,
+      "charclass": "CQB",
+      "abshp": 20
+    },
+    {
+      "col": 10,
+      "row": 0,
+      "weapon1": 13,
+      "head": 20,
+      "armor": 20,
+      "charclass": "NONE",
+      "abshp": 20
+    },
+    {
+      "col": 10,
+      "row": 1,
+      "weapon1": 13,
+      "head": 20,
+      "armor": 20,
+      "charclass": "NONE",
+      "abshp": 20
+    },
+    {
+      "col": 10,
+      "row": 2,
+      "weapon1": 9,
+      "head": 14,
+      "armor": 14,
+      "charclass": "CQB",
+      "abshp": 20
+    },
+    {
+      "col": 10,
+      "row": 3,
+      "weapon1": 21,
+      "head": 15,
+      "armor": 15,
+      "charclass": "CQB",
+      "abshp": 20
+    },
+    {
+      "col": 10,
+      "row": 4,
+      "weapon1": 6,
+      "head": 13,
+      "armor": 13,
+      "charclass": "CQB",
+      "abshp": 20
+    },
+    {
+      "col": 10,
+      "row": 5,
+      "weapon1": 6,
+      "head": 13,
+      "armor": 13,
+      "charclass": "CQB",
+      "abshp": 20
+    }
+  ]
+}
