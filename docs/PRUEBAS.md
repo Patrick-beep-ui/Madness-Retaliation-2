@@ -7,7 +7,7 @@
 | Prueba 01 | Arranque, cinemática, cuatro objetos adicionales, equipamiento, uso en combate y guardado/carga después de cerrar y abrir | Confirmado |
 | Prueba 02 | Primer encuentro con un agente de lentes rojos y funcionamiento durante la prueba | Confirmado |
 | Limpieza del repositorio | Se conservó exactamente el SWF de la prueba 02 | Comprobación histórica previa a la fase 2 |
-| Sector de la fase 2 | Seis salas, mapa y minimapa, tarjeta, puerta y lockers | Implementado; lectura del SWF y renderizado del mapa realizados; prueba en Flash Player pendiente |
+| Sector de la fase 2 | Seis salas, mapa y minimapa, tarjeta, puerta, lockers y guardado/carga | Confirmado por Patrick: todo funcionando correctamente |
 
 ## Lista para futuras versiones
 

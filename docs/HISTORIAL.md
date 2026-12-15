@@ -45,3 +45,16 @@ El SWF permanece igual a la prueba 02. Se mantiene el guardado `madness_test_inv
 - Guía final de recorrido, tarjeta, locker y comprobación de guardado/carga en FASE_2.md.
 - Se conserva `madness_fase2_sector`; esta corrección de presentación mantiene la partida de la entrega 2.
 - Archivo leído nuevamente con el descompilador y mapa renderizado. Confirmación jugando en Flash Player pendiente.
+
+## Fase 2 — Confirmación del usuario
+
+Patrick confirmó que todo el sector funciona correctamente, incluyendo la progresión y las comprobaciones descritas. Esta confirmación corresponde al SWF de la fase 2.
+
+## Fase 3 — Entrega 1: recorrido y objetivo
+
+- Nuevo recorrido de 12 salas y objetivo de llegar a extracción, sala 12.
+- Mapas ampliados y contador de exploración sobre 12 salas.
+- Dos rutas de acceso con tarjeta: puerta principal y ascensor que acorta el regreso.
+- En esta entrega se conserva temporalmente el equipo gratuito y los encuentros sencillos de la prueba anterior.
+- Guardado independiente `madness_fase3_recorrido`.
+- Datos del SWF inspeccionados y mapa renderizado; prueba jugando de la fase 3 pendiente.

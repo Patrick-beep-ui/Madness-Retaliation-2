@@ -41,15 +41,15 @@ Proceso acordado: inspeccionar y modificar el SWF como en las pruebas 01 y 02, a
 - [x] 2.2 Adaptar el mapa visual y el minimapa para que coincidan con las conexiones nuevas.
 - [x] 2.3 Mover un locker y modificar su contenido usando armas, cabezas, cuerpos y consumibles existentes.
 - [x] 2.4 Incorporar un acceso con tarjeta y colocar la tarjeta en una zona alcanzable.
-- [ ] 2.5 Comprobar recorridos de ida y vuelta, marcador del mapa, desbloqueo, recogida de objetos y guardado/carga.
+- [x] 2.5 Comprobar recorridos de ida y vuelta, marcador del mapa, desbloqueo, recogida de objetos y guardado/carga.
 
-Entregable implementado: SWF de seis salas con mapa, recompensa y acceso por tarjeta. La comprobación jugable de 2.5 sigue pendiente.
+Entregable implementado: SWF de seis salas con mapa, recompensa y acceso por tarjeta. Patrick confirmó el funcionamiento completo de este sector.
 
 Cierre: recorrer todas sus salas sin bloqueos involuntarios; encontrar el locker, obtener la tarjeta y abrir el acceso previsto. El mapa debe representar correctamente el recorrido.
 
 ## Fase 3 — Primer sector de campaña
 
-- [ ] 3.1 Definir el objetivo y dibujar el recorrido del primer sector de 10–12 salas.
+- [x] 3.1 Definir el objetivo y dibujar el recorrido del primer sector de 10–12 salas.
 - [ ] 3.2 Construir cuatro encuentros con composiciones y posiciones diferentes.
 - [ ] 3.3 Distribuir tres lockers con una progresión de armas, cabezas, cuerpos y consumibles.
 - [ ] 3.4 Integrar una tarjeta, un atajo y una recompensa opcional de exploración.
