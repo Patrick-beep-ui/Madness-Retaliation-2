@@ -24,7 +24,7 @@ Cada cambio debe indicar:
 
 ## Guardados
 
-La versión actual conserva el identificador `madness_test_inv002`. Las próximas entregas indicarán si lo mantienen o usan otro guardado.
+La mini campaña actual usa `madness_fase3_campana`, separado de las pruebas anteriores. Empieza con START NEW GAME para estrenar este sector. Las próximas entregas indicarán si mantienen ese guardado.
 
 Cambios de lockers y accesos pueden quedar ocultos al cargar una partida anterior, porque esos datos se guardan. Para comprobar encuentros y progresión nuevos, una partida nueva será la referencia cuando corresponda.
 

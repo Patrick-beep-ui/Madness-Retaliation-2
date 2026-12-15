@@ -45,3 +45,40 @@ El SWF permanece igual a la prueba 02. Se mantiene el guardado `madness_test_inv
 - Guía final de recorrido, tarjeta, locker y comprobación de guardado/carga en FASE_2.md.
 - Se conserva `madness_fase2_sector`; esta corrección de presentación mantiene la partida de la entrega 2.
 - Archivo leído nuevamente con el descompilador y mapa renderizado. Confirmación jugando en Flash Player pendiente.
+
+## Fase 2 — Confirmación del usuario
+
+Patrick confirmó que todo el sector funciona correctamente, incluyendo la progresión y las comprobaciones descritas. Esta confirmación corresponde al SWF de la fase 2.
+
+## Fase 3 — Entrega 1: recorrido y objetivo
+
+- Nuevo recorrido de 12 salas y objetivo de llegar a extracción, sala 12.
+- Mapas ampliados y contador de exploración sobre 12 salas.
+- Dos rutas de acceso con tarjeta: puerta principal y ascensor que acorta el regreso.
+- En esta entrega se conserva temporalmente el equipo gratuito y los encuentros sencillos de la prueba anterior.
+- Guardado independiente `madness_fase3_recorrido`.
+- Datos del SWF inspeccionados y mapa renderizado; prueba jugando de la fase 3 pendiente.
+
+## Fase 3 — Entrega 2: encuentros e inventario
+
+- Cuatro encuentros diferentes: patio, bodega, galería y seguridad.
+- Mezcla de enemigos básicos, agentes 1337, tiradores y agente de lentes rojos, con equipo y valores originales de esas plantillas.
+- Inventario inicial de campaña restaurado al del juego original; se retiran los cuatro objetos gratuitos de prueba.
+- Guardado separado `madness_fase3_encuentros`.
+- Datos inspeccionados en el SWF; comprobación jugando pendiente.
+
+## Fase 3 — Entrega 3: recompensas y progresión
+
+- Tres lockers: suministros opcionales en 4, arsenal en 7 y control en 8.
+- Armas, cabezas, cuerpo y consumibles distribuidos como progresión de campaña.
+- Tarjeta nivel 1 trasladada a control; abre la puerta de acceso y el ascensor del atajo.
+- Guardado independiente `madness_fase3_campana`.
+- Distribución inspeccionada en el SWF; comprobación jugando pendiente.
+
+## Fase 3 — Entrega 4: objetivo visible y cierre provisional
+
+- Aviso del objetivo en la sala 1 y aviso SECTOR COMPLETADO en extracción, sala 12.
+- Los avisos se integran en los fondos de esas salas; no añaden flags ni alteran el código de combate o guardado de la entrega 3.
+- Se puede seguir explorando y guardar después de llegar a extracción; al cargar en la sala 12 se vuelve a mostrar el cierre.
+- Se conserva `madness_fase3_campana` y la compatibilidad con la entrega 3.
+- Guía final y documentación actualizadas. Mapa, inicio y cierre renderizados; datos inspeccionados. Partida completa en Flash Player pendiente de confirmación de Patrick.

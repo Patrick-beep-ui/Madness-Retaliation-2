@@ -2,7 +2,7 @@
 
 Objetivo: crear una continuación personal conservando las mecánicas, animaciones y sensación del juego original. Primero construiremos una campaña con los recursos existentes; después ampliaremos el catálogo y los comportamientos.
 
-Estado: pruebas iniciales completadas y documentación de la base preparada. Continuaremos modificando gradualmente el SWF y entregándolo por commit en este repositorio.
+Estado: fases 0–2 confirmadas; mini campaña de la fase 3 implementada y pendiente de comprobación jugando. Continuamos modificando gradualmente el SWF y entregándolo por commit en este repositorio.
 
 ## Forma de trabajar
 
@@ -21,7 +21,7 @@ Estado: pruebas iniciales completadas y documentación de la base preparada. Con
 - [x] 0.4 Sustituir un enemigo del primer combate por el agente de lentes rojos con Desert Eagle y 10 HP.
 - [x] 0.5 Confirmar el funcionamiento de la prueba 02.
 
-Entregables comprobados: prueba 01 de inventario y prueba 02 del primer encuentro. El SWF actual es la prueba 02.
+Entregables comprobados: prueba 01 de inventario y prueba 02 del primer encuentro. Estas pruebas son los antecedentes del SWF actual.
 
 ## Fase 1 — Entender y documentar la base
 
@@ -41,19 +41,19 @@ Proceso acordado: inspeccionar y modificar el SWF como en las pruebas 01 y 02, a
 - [x] 2.2 Adaptar el mapa visual y el minimapa para que coincidan con las conexiones nuevas.
 - [x] 2.3 Mover un locker y modificar su contenido usando armas, cabezas, cuerpos y consumibles existentes.
 - [x] 2.4 Incorporar un acceso con tarjeta y colocar la tarjeta en una zona alcanzable.
-- [ ] 2.5 Comprobar recorridos de ida y vuelta, marcador del mapa, desbloqueo, recogida de objetos y guardado/carga.
+- [x] 2.5 Comprobar recorridos de ida y vuelta, marcador del mapa, desbloqueo, recogida de objetos y guardado/carga.
 
-Entregable implementado: SWF de seis salas con mapa, recompensa y acceso por tarjeta. La comprobación jugable de 2.5 sigue pendiente.
+Entregable implementado: SWF de seis salas con mapa, recompensa y acceso por tarjeta. Patrick confirmó el funcionamiento completo de este sector.
 
 Cierre: recorrer todas sus salas sin bloqueos involuntarios; encontrar el locker, obtener la tarjeta y abrir el acceso previsto. El mapa debe representar correctamente el recorrido.
 
 ## Fase 3 — Primer sector de campaña
 
-- [ ] 3.1 Definir el objetivo y dibujar el recorrido del primer sector de 10–12 salas.
-- [ ] 3.2 Construir cuatro encuentros con composiciones y posiciones diferentes.
-- [ ] 3.3 Distribuir tres lockers con una progresión de armas, cabezas, cuerpos y consumibles.
-- [ ] 3.4 Integrar una tarjeta, un atajo y una recompensa opcional de exploración.
-- [ ] 3.5 Preparar el inventario inicial de campaña y un cierre provisional que permita terminar este sector de forma clara.
+- [x] 3.1 Definir el objetivo y dibujar el recorrido del primer sector de 10–12 salas.
+- [x] 3.2 Construir cuatro encuentros con composiciones y posiciones diferentes.
+- [x] 3.3 Distribuir tres lockers con una progresión de armas, cabezas, cuerpos y consumibles.
+- [x] 3.4 Integrar una tarjeta, un atajo y una recompensa opcional de exploración.
+- [x] 3.5 Preparar el inventario inicial de campaña y un cierre provisional que permita terminar este sector de forma clara.
 - [ ] 3.6 Completar una partida del sector y comprobar el guardado/carga antes y después de obtener la tarjeta.
 
 Entregable: primera mini campaña jugable de principio a fin, con recursos originales.
@@ -132,9 +132,10 @@ Cierre: una partida completa confirmada y un paquete final reproducible, sin pro
 
 ## Siguiente tarea
 
-Siguiente tarea: 2.5, confirmar jugando en Flash Player el recorrido, desbloqueo y guardado/carga del sector ya implementado. Las entregas 1–3 se prepararon en la rama fase/1. Se conserva Madness_Retaliation_Prueba.swf como nombre estable.
+Siguiente tarea: 3.6, completar la mini campaña en Flash Player y comprobar el guardado/carga antes y después de obtener la tarjeta, así como el cierre en extracción. Las cuatro entregas de esta fase se prepararon en la rama fase/3. Se conserva Madness_Retaliation_Prueba.swf como nombre estable.
 
 ## Bitácora de confirmaciones
 
 - Prueba 01: Patrick confirmó arranque, cinemática, cuatro objetos adicionales, equipamiento y uso en combate, guardado y carga después de cerrar y abrir.
 - Prueba 02: Patrick confirmó que el primer encuentro con un agente de lentes rojos funciona correctamente.
+- Fase 2: Patrick confirmó el recorrido completo, mapas, progresión y guardado/carga: «10/10, todo funcionando correctamente».

@@ -50,7 +50,7 @@ Al probar guardado/carga, comprueba que se conserven la tarjeta, el equipo recog
 
 ## Estado
 
-El archivo se ha inspeccionado con el descompilador para comprobar las conexiones, el acceso y las recompensas. Se renderizó la representación visual del mapa y se ajustó el fondo a los extremos del minimapa. La confirmación de navegación, desbloqueo y guardado/carga jugando en Flash Player queda pendiente.
+El archivo se ha inspeccionado con el descompilador para comprobar las conexiones, el acceso y las recompensas. Se renderizó la representación visual del mapa y se ajustó el fondo a los extremos del minimapa. Patrick confirmó el funcionamiento del recorrido, desbloqueo y guardado/carga.
 
 ## Comprobación de guardado/carga
 
@@ -59,4 +59,4 @@ El archivo se ha inspeccionado con el descompilador para comprobar las conexione
 - Abre la puerta de la sala 3, guarda y carga: el acceso debe continuar abierto.
 - Visita las seis salas y guarda: el registro de exploración debe corresponder a seis salas, con 100 % al haberlas visitado todas.
 
-Estas comprobaciones jugando están pendientes de confirmación. La documentación distingue el contenido implementado de los resultados observados en Flash Player.
+Patrick confirmó que todo funciona correctamente. La documentación distingue el contenido implementado de los resultados observados en Flash Player.
