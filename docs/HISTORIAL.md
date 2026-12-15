@@ -19,3 +19,12 @@ El SWF permanece igual a la prueba 02. Se mantiene el guardado `madness_test_inv
 - Conserva los atributos originales de los objetos.
 - Usa el guardado independiente `madness_test_inv001`.
 - Patrick confirmó inventario, equipamiento, combate, cinemática y guardado/carga.
+
+## Fase 2 — Entrega 1: recorrido y mapas
+
+- Nuevo recorrido de seis salas, con una ramificación hacia bodega y armería.
+- Mapa grande y minimapa adaptados al recorrido, con contador de seis salas.
+- Encuentros distribuidos en cruce, bodega y sala final; atributos originales conservados.
+- Se mantiene el inventario adicional de las pruebas anteriores.
+- Guardado independiente `madness_fase2_mapa`. Empezar con START NEW GAME.
+- Inspección del SWF y renderizado del mapa realizados; comprobación en Flash Player pendiente.
