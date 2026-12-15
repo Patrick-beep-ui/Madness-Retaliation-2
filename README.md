@@ -12,7 +12,7 @@ Abre **[Madness_Retaliation_Prueba.swf](Madness_Retaliation_Prueba.swf)** con el
 
 Cada entrega actualizará ese mismo archivo por commit. No hace falta compilar ni instalar herramientas de desarrollo.
 
-**Versión actual:** fase 3, entrega 3: mini campaña de 12 salas con cuatro encuentros, tres lockers, tarjeta y atajo. Inventario inicial original. Empieza con START NEW GAME; guardado independiente `madness_fase3_campana`.
+**Versión actual:** fase 3, mini campaña de 12 salas: cuatro encuentros, tres lockers, tarjeta, atajo y cierre en extracción. Empieza con **START NEW GAME**. Usa el guardado independiente `madness_fase3_campana`. La comprobación de una partida completa en Flash Player está pendiente.
 
 ## Documentación
 
@@ -25,7 +25,7 @@ Cada entrega actualizará ese mismo archivo por commit. No hace falta compilar n
 | [Proceso de trabajo](docs/PROCESO.md) | Modificación del SWF, entrega por GitHub y comprobación jugando |
 | [Pruebas](docs/PRUEBAS.md) | Lo que ya comprobamos y cómo revisar futuras versiones |
 | [Mini campaña](docs/FASE_3.md) | Sector actual, objetivo y recorrido |
-| [Sector de prueba](docs/FASE_2.md) | Recorrido actual y pasos para comprobarlo |
+| [Sector de prueba](docs/FASE_2.md) | Recorrido anterior, confirmado por Patrick |
 | [Plan](docs/PLAN.md) | Tareas por fases |
 | [Historial](docs/HISTORIAL.md) | Cambios de cada entrega |
 

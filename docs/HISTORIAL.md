@@ -74,3 +74,11 @@ Patrick confirmó que todo el sector funciona correctamente, incluyendo la progr
 - Tarjeta nivel 1 trasladada a control; abre la puerta de acceso y el ascensor del atajo.
 - Guardado independiente `madness_fase3_campana`.
 - Distribución inspeccionada en el SWF; comprobación jugando pendiente.
+
+## Fase 3 — Entrega 4: objetivo visible y cierre provisional
+
+- Aviso del objetivo en la sala 1 y aviso SECTOR COMPLETADO en extracción, sala 12.
+- Los avisos se integran en los fondos de esas salas; no añaden flags ni alteran el código de combate o guardado de la entrega 3.
+- Se puede seguir explorando y guardar después de llegar a extracción; al cargar en la sala 12 se vuelve a mostrar el cierre.
+- Se conserva `madness_fase3_campana` y la compatibilidad con la entrega 3.
+- Guía final y documentación actualizadas. Mapa, inicio y cierre renderizados; datos inspeccionados. Partida completa en Flash Player pendiente de confirmación de Patrick.

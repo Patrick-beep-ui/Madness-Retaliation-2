@@ -1,6 +1,6 @@
 # Base técnica y funcional
 
-Esta documentación describe las estructuras del juego original y de las primeras pruebas, derivadas de Madness Retaliation v1.5.8. El sector actual de seis salas se detalla en [FASE_2.md](FASE_2.md). Los nombres de clases y funciones corresponden al código observado al descompilar el SWF. Se documentan los subsistemas necesarios para continuar el mod; no se ha auditado exhaustivamente cada método ni cada encuentro.
+Esta documentación describe las estructuras del juego original y de las primeras pruebas, derivadas de Madness Retaliation v1.5.8. La mini campaña actual de 12 salas se detalla en [FASE_3.md](FASE_3.md); el sector anterior de seis salas está en [FASE_2.md](FASE_2.md). Los nombres de clases y funciones corresponden al código observado al descompilar el SWF. Se documentan los subsistemas necesarios para continuar el mod; no se ha auditado exhaustivamente cada método ni cada encuentro.
 
 ## Arquitectura
 
@@ -79,11 +79,11 @@ Las armas tienen dos convenciones de ID: el ID del inventario y el ID de arma eq
 
 `roomdata` define conexiones `[izquierda, derecha, arriba, abajo]`; `0` significa ausencia de salida. El mapa visual contiene instancias `r1` a `r176`. `updateMaps` utiliza sus posiciones para el marcador y su visibilidad para mostrar exploración.
 
-Cambiar las conexiones **no redibuja esos símbolos**. La fase 2 debe adaptar tanto las conexiones como el mapa visual y el minimapa, y comprobar que coincidan. También hay límites de 176 salas y condiciones de eventos codificados en diferentes funciones.
+Cambiar las conexiones **no redibuja esos símbolos**. Las fases 2 y 3 adaptan conexiones, mapa visual y minimapa. La fase 3 utiliza 12 instancias activas y ajusta a 12 los recorridos de exploración y mapas. El original contiene otros límites de 176 salas y condiciones de eventos codificados en diferentes funciones.
 
 ## Guardado y compatibilidad
 
-`SharedObject.getLocal` almacena una partida local. La configuración actual utiliza `madness_test_inv002`, compartida por la carga principal, `SaveMenu` y la vista de carga del menú. Cuando separemos el guardado de una versión, habrá que actualizar sus referencias de forma consistente.
+`SharedObject.getLocal` almacena una partida local. La configuración actual utiliza `madness_fase3_campana`, compartida por la carga principal, `SaveMenu` y la vista de carga del menú. Cuando separemos el guardado de una versión, habrá que actualizar sus referencias de forma consistente.
 
 | Dato persistido | Uso |
 | --- | --- |
@@ -97,6 +97,6 @@ El mapa lógico y la distribución inicial de enemigos se definen en el SWF; los
 
 ## Lo demostrado y lo pendiente
 
-Demostrado jugando por Patrick: inventario añadido, equipamiento, combate, cinemática, guardado/carga y primer encuentro con agente de lentes rojos.
+Demostrado jugando por Patrick: inventario añadido, equipamiento, combate, cinemática, guardado/carga y primer encuentro con agente de lentes rojos; también el sector de seis salas de la fase 2, con mapa, minimapa, lockers y acceso por tarjeta.
 
-Pendiente: mapa nuevo, redistribución completa de campaña, recursos nuevos, catálogo ampliado y habilidades nuevas. Cada cambio se preparará y comprobará de forma gradual.
+Pendiente: confirmar jugando la mini campaña de 12 salas de la fase 3. Después continuaremos con la campaña completa, recursos nuevos, catálogo ampliado y habilidades nuevas. Cada cambio se preparará y comprobará de forma gradual.

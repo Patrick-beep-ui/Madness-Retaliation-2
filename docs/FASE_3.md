@@ -1,59 +1,48 @@
 # Fase 3 — Sector 01: extracción
 
-## Objetivo y recorrido
+Consigue la tarjeta nivel 1 y alcanza la sala 12. El objetivo se muestra en la sala inicial; al llegar a extracción aparece **SECTOR COMPLETADO**. Es un cierre provisional: puedes seguir explorando, volver atrás y guardar.
 
-El objetivo de la mini campaña es conseguir la tarjeta nivel 1 y alcanzar la sala 12, el punto de extracción.
+## Jugar
 
-| Sala | Nombre | Conexiones |
+Cierra el juego, ejecuta `git pull` y abre `Madness_Retaliation_Prueba.swf` con el mismo Flash Player de las pruebas anteriores. Elige **START NEW GAME** para iniciar esta campaña.
+
+El grupo conserva sus cuatro personajes, equipo y stock iniciales del juego original. Las mejoras gratuitas de las pruebas de inventario se retiran; ahora hay que recoger equipo durante el recorrido. No se cambian las estadísticas globales de armas ni equipo, las animaciones ni las reglas del combate.
+
+## Recorrido
+
+| Sala | Nombre | Conexiones y contenido |
 | --- | --- | --- |
-| 1 | Inicio | Derecha: 2 |
-| 2 | Patio | Izquierda: 1; derecha: 3; abajo: 4 |
+| 1 | Inicio | Derecha: 2. Aviso del objetivo |
+| 2 | Patio | Izquierda: 1; derecha: 3; abajo: 4. Primer combate |
 | 3 | Cruce | Izquierda: 2; derecha: 9; abajo: 5 |
-| 4 | Suministros | Arriba: 2; ramificación opcional |
-| 5 | Bodega | Arriba: 3; abajo: 6 |
+| 4 | Suministros | Arriba: 2. Locker opcional |
+| 5 | Bodega | Arriba: 3; abajo: 6. Segundo combate |
 | 6 | Pasarela | Arriba: 5; derecha: 7 |
-| 7 | Arsenal | Izquierda: 6; derecha: 8 |
-| 8 | Control | Izquierda: 7; arriba: 10, mediante ascensor con tarjeta |
-| 9 | Acceso principal | Izquierda: 3; derecha: 10, mediante puerta con tarjeta |
-| 10 | Galería | Izquierda: 9; derecha: 11; abajo: 8 |
-| 11 | Seguridad | Izquierda: 10; derecha: 12 |
-| 12 | Extracción | Izquierda: 11 |
+| 7 | Arsenal | Izquierda: 6; derecha: 8. Locker de equipo |
+| 8 | Control | Izquierda: 7; arriba: 10. Locker con tarjeta y ascensor nivel 1 |
+| 9 | Acceso principal | Izquierda: 3; derecha: 10. Puerta nivel 1 |
+| 10 | Galería | Izquierda: 9; derecha: 11; abajo: 8. Tercer combate |
+| 11 | Seguridad | Izquierda: 10; derecha: 12. Última defensa |
+| 12 | Extracción | Izquierda: 11. Aviso de sector completado |
 
-El trayecto de control hacia galería forma un atajo: evita volver por arsenal, pasarela, bodega, cruce y acceso principal. Tanto el acceso principal como el ascensor requieren tarjeta nivel 1.
+Después del patio, conviene visitar los suministros opcionales de la sala 4. Desde el cruce baja hacia bodega, pasarela, arsenal y control. Recoge la tarjeta en control y pulsa el panel del ascensor para subir directamente a galería. Este atajo evita volver por las salas 7, 6, 5, 3 y 9.
 
-El mapa y el minimapa representan las 12 salas; los nodos se descubren al explorar. La exploración se calcula sobre 12 salas.
+También puedes volver por ese camino largo y usar la tarjeta en el panel de la puerta derecha de la sala 9. Antes de conseguirla, ese acceso debe denegarte el paso. Supera galería y seguridad para alcanzar extracción.
 
-## Entregas
+Mapa y minimapa muestran las 12 salas, sus nombres y conexiones. Las salas se revelan al explorar y el marcador indica tu posición. El enlace del ascensor está resaltado; el porcentaje se calcula sobre 12 salas.
 
-1. Recorrido de 12 salas, objetivo y mapas. Conserva temporalmente el inventario y los encuentros sencillos de la prueba anterior; la tarjeta permanece en la bodega y el locker de equipo en la pasarela.
-2. Cuatro encuentros diferentes e inventario inicial de campaña.
-3. Tres lockers y redistribución final de la tarjeta y las recompensas.
-4. Cierre provisional, ajustes y guía de comprobación.
+## Cuatro encuentros
 
-## Primera entrega
+| Sala | Composición |
+| --- | --- |
+| 2. Patio | Tres enemigos básicos; uno con Glock |
+| 5. Bodega | Dos agentes 1337, con Beretta y cuchillo, y un enemigo básico |
+| 10. Galería | Agente con MP5, agente con Beretta y enemigo de melee |
+| 11. Seguridad | Agente de lentes rojos con Desert Eagle, dos agentes 1337 y un básico con Glock |
 
-Guardado separado: `madness_fase3_recorrido`. Empezar con START NEW GAME.
+Se mantienen los valores de las plantillas utilizadas: básicos con 3 HP, agentes 1337 con 5 HP y agente de lentes rojos con 10 HP. La dificultad del conjunto todavía requiere una partida completa.
 
-En este primer commit la sala de extracción marca el destino del recorrido; su señal de cierre se añadirá en la cuarta entrega. El contenido del sector se completará con los siguientes commits.
-
-Estado: conexiones y datos inspeccionados en el SWF; mapa renderizado. La prueba jugando de esta versión está pendiente.
-
-## Entrega 2 — Encuentros e inventario de campaña
-
-| Sala | Encuentro | Composición |
-| --- | --- | --- |
-| 2. Patio | Primer contacto | Tres enemigos básicos; uno lleva Glock |
-| 5. Bodega | Grupo mixto | Dos agentes 1337 y un enemigo básico |
-| 10. Galería | Tiradores | Agente con MP5, agente con Beretta y un enemigo de melee |
-| 11. Seguridad | Última defensa | Agente de lentes rojos con Desert Eagle, dos agentes 1337 y un enemigo básico |
-
-Se conserva la vida de las plantillas utilizadas: 3 para básicos, 5 para 1337 y 10 para el agente de lentes rojos. Las estadísticas globales de armas y equipo no se modifican.
-
-El grupo empieza con el equipamiento original del juego. Se retiran la Desert Eagle, Mossberg, Assault Helmet y Assault Armor gratuitos de las pruebas previas: las mejoras se conseguirán en los lockers.
-
-Guardado independiente de esta entrega: `madness_fase3_encuentros`. La distribución definitiva de recompensas y tarjeta se incorpora en la entrega 3.
-
-## Entrega 3 — Lockers y progresión
+## Tres lockers
 
 | Sala | Recompensas |
 | --- | --- |
@@ -61,8 +50,21 @@ Guardado independiente de esta entrega: `madness_fase3_encuentros`. La distribuc
 | 7. Arsenal | Mossberg 500, Tactical Mask y dos flashbangs |
 | 8. Control | Tarjeta nivel 1, bandana y dos medkits |
 
-El locker opcional de la sala 4 mejora el equipo antes de la bodega. El arsenal ofrece una escopeta y apoyo antes de los tiradores y del encuentro final. Las estadísticas originales de estos objetos se conservan.
+El locker opcional mejora el equipo antes de la bodega. El arsenal ofrece una escopeta y apoyo antes de los últimos encuentros. Recoge cada entrada del locker para conservar todos sus objetos.
 
-La tarjeta se obtiene en control, sala 8. Puedes volver por el camino largo y abrir la puerta de la sala 9, o pulsar el panel del ascensor en control para subir directamente a la galería, sala 10.
+## Guardado y comprobación jugando
 
-Guardado independiente de la mini campaña: `madness_fase3_campana`. Inicia con START NEW GAME. Las partidas de fases anteriores no se cargan en esta versión.
+Guardado independiente: `madness_fase3_campana`. Las partidas de las fases anteriores permanecen separadas. El cuarto commit conserva el guardado del tercero; los dos primeros commits de esta fase usaban identificadores temporales distintos.
+
+- [ ] Arrancar una partida nueva y ver el objetivo en la sala 1.
+- [ ] Completar los cuatro encuentros y equipar las recompensas.
+- [ ] Recoger los tres lockers; comprobar que sus contenidos no reaparezcan al cargar.
+- [ ] Verificar la denegación del acceso de la sala 9 antes de obtener la tarjeta.
+- [ ] Guardar antes de conseguir la tarjeta, cerrar, abrir y cargar.
+- [ ] Recoger la tarjeta en la sala 8 y utilizar el ascensor hacia la sala 10.
+- [ ] Abrir también la puerta de la sala 9 con esa tarjeta.
+- [ ] Guardar después del desbloqueo, cerrar, abrir y comprobar sala, equipo, tarjeta, accesos y exploración.
+- [ ] Llegar a la sala 12 y ver SECTOR COMPLETADO; guardar y cargar allí para comprobar que el aviso y la ubicación se recuperen.
+- [ ] Visitar las 12 salas y comprobar el mapa, el minimapa y el 100 % de exploración.
+
+Durante la preparación se inspeccionaron los datos y el código del SWF y se renderizaron el mapa y los avisos de inicio y cierre. No se ha realizado una partida completa en Flash Player en este entorno. Esta fase quedará confirmada cuando Patrick complete el recorrido y reporte el resultado.
