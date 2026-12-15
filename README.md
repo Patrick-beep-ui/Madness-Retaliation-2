@@ -12,7 +12,7 @@ Abre **[Madness_Retaliation_Prueba.swf](Madness_Retaliation_Prueba.swf)** con el
 
 Cada entrega actualizará ese mismo archivo por commit. No hace falta compilar ni instalar herramientas de desarrollo.
 
-**Versión actual:** fase 3, entrega 2: recorrido de 12 salas, cuatro encuentros diferentes e inventario inicial de campaña. Empieza con START NEW GAME; guardado independiente `madness_fase3_encuentros`.
+**Versión actual:** fase 3, entrega 3: mini campaña de 12 salas con cuatro encuentros, tres lockers, tarjeta y atajo. Inventario inicial original. Empieza con START NEW GAME; guardado independiente `madness_fase3_campana`.
 
 ## Documentación
 

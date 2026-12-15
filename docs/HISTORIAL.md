@@ -66,3 +66,11 @@ Patrick confirmó que todo el sector funciona correctamente, incluyendo la progr
 - Inventario inicial de campaña restaurado al del juego original; se retiran los cuatro objetos gratuitos de prueba.
 - Guardado separado `madness_fase3_encuentros`.
 - Datos inspeccionados en el SWF; comprobación jugando pendiente.
+
+## Fase 3 — Entrega 3: recompensas y progresión
+
+- Tres lockers: suministros opcionales en 4, arsenal en 7 y control en 8.
+- Armas, cabezas, cuerpo y consumibles distribuidos como progresión de campaña.
+- Tarjeta nivel 1 trasladada a control; abre la puerta de acceso y el ascensor del atajo.
+- Guardado independiente `madness_fase3_campana`.
+- Distribución inspeccionada en el SWF; comprobación jugando pendiente.

@@ -52,3 +52,17 @@ Se conserva la vida de las plantillas utilizadas: 3 para básicos, 5 para 1337 y
 El grupo empieza con el equipamiento original del juego. Se retiran la Desert Eagle, Mossberg, Assault Helmet y Assault Armor gratuitos de las pruebas previas: las mejoras se conseguirán en los lockers.
 
 Guardado independiente de esta entrega: `madness_fase3_encuentros`. La distribución definitiva de recompensas y tarjeta se incorpora en la entrega 3.
+
+## Entrega 3 — Lockers y progresión
+
+| Sala | Recompensas |
+| --- | --- |
+| 4. Suministros, opcional | Beretta 92, Assault Armor y tres medkits |
+| 7. Arsenal | Mossberg 500, Tactical Mask y dos flashbangs |
+| 8. Control | Tarjeta nivel 1, bandana y dos medkits |
+
+El locker opcional de la sala 4 mejora el equipo antes de la bodega. El arsenal ofrece una escopeta y apoyo antes de los tiradores y del encuentro final. Las estadísticas originales de estos objetos se conservan.
+
+La tarjeta se obtiene en control, sala 8. Puedes volver por el camino largo y abrir la puerta de la sala 9, o pulsar el panel del ascensor en control para subir directamente a la galería, sala 10.
+
+Guardado independiente de la mini campaña: `madness_fase3_campana`. Inicia con START NEW GAME. Las partidas de fases anteriores no se cargan en esta versión.

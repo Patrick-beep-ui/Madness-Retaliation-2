@@ -51,8 +51,8 @@ Cierre: recorrer todas sus salas sin bloqueos involuntarios; encontrar el locker
 
 - [x] 3.1 Definir el objetivo y dibujar el recorrido del primer sector de 10–12 salas.
 - [x] 3.2 Construir cuatro encuentros con composiciones y posiciones diferentes.
-- [ ] 3.3 Distribuir tres lockers con una progresión de armas, cabezas, cuerpos y consumibles.
-- [ ] 3.4 Integrar una tarjeta, un atajo y una recompensa opcional de exploración.
+- [x] 3.3 Distribuir tres lockers con una progresión de armas, cabezas, cuerpos y consumibles.
+- [x] 3.4 Integrar una tarjeta, un atajo y una recompensa opcional de exploración.
 - [x] 3.5 Preparar el inventario inicial de campaña y un cierre provisional que permita terminar este sector de forma clara.
 - [ ] 3.6 Completar una partida del sector y comprobar el guardado/carga antes y después de obtener la tarjeta.
 
