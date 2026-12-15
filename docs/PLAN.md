@@ -43,7 +43,7 @@ Proceso acordado: inspeccionar y modificar el SWF como en las pruebas 01 y 02, a
 - [x] 2.4 Incorporar un acceso con tarjeta y colocar la tarjeta en una zona alcanzable.
 - [ ] 2.5 Comprobar recorridos de ida y vuelta, marcador del mapa, desbloqueo, recogida de objetos y guardado/carga.
 
-Entregable: SWF de recorrido nuevo con mapa, recompensa y acceso funcionales.
+Entregable implementado: SWF de seis salas con mapa, recompensa y acceso por tarjeta. La comprobación jugable de 2.5 sigue pendiente.
 
 Cierre: recorrer todas sus salas sin bloqueos involuntarios; encontrar el locker, obtener la tarjeta y abrir el acceso previsto. El mapa debe representar correctamente el recorrido.
 
@@ -132,7 +132,7 @@ Cierre: una partida completa confirmada y un paquete final reproducible, sin pro
 
 ## Siguiente tarea
 
-Siguiente tarea: 2.1, diseñar el recorrido de prueba de 4–6 salas. Se preparará gradualmente, adaptando las conexiones, el mapa visual y el minimapa. Las versiones futuras se entregan por commit en este repositorio, manteniendo Madness_Retaliation_Prueba.swf como nombre estable.
+Siguiente tarea: 2.5, confirmar jugando en Flash Player el recorrido, desbloqueo y guardado/carga del sector ya implementado. Las entregas 1–3 se prepararon en la rama fase/1. Se conserva Madness_Retaliation_Prueba.swf como nombre estable.
 
 ## Bitácora de confirmaciones
 

@@ -37,3 +37,11 @@ El SWF permanece igual a la prueba 02. Se mantiene el guardado `madness_test_inv
 - Acceso nivel 1 señalado en el mapa.
 - Guardado independiente `madness_fase2_sector`; requiere START NEW GAME para esta prueba.
 - Datos del SWF comprobados con el descompilador; comprobación jugando pendiente.
+
+## Fase 2 — Entrega 3: presentación y cierre
+
+- Fondo del minimapa ampliado para cubrir sus extremos al visitar las salas 1 y 4.
+- Instrucción de cierre integrada en el encabezado del mapa grande, evitando que el pie se mezcle con el minimapa.
+- Guía final de recorrido, tarjeta, locker y comprobación de guardado/carga en FASE_2.md.
+- Se conserva `madness_fase2_sector`; esta corrección de presentación mantiene la partida de la entrega 2.
+- Archivo leído nuevamente con el descompilador y mapa renderizado. Confirmación jugando en Flash Player pendiente.

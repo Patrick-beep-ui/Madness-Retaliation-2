@@ -1,6 +1,6 @@
 # Base técnica y funcional
 
-Esta documentación describe la prueba 02, derivada de Madness Retaliation v1.5.8. Los nombres de clases y funciones corresponden al código observado al descompilar el SWF. Se documentan los subsistemas necesarios para continuar el mod; no se ha auditado exhaustivamente cada método ni cada encuentro.
+Esta documentación describe las estructuras del juego original y de las primeras pruebas, derivadas de Madness Retaliation v1.5.8. El sector actual de seis salas se detalla en [FASE_2.md](FASE_2.md). Los nombres de clases y funciones corresponden al código observado al descompilar el SWF. Se documentan los subsistemas necesarios para continuar el mod; no se ha auditado exhaustivamente cada método ni cada encuentro.
 
 ## Arquitectura
 
