@@ -19,3 +19,29 @@ El SWF permanece igual a la prueba 02. Se mantiene el guardado `madness_test_inv
 - Conserva los atributos originales de los objetos.
 - Usa el guardado independiente `madness_test_inv001`.
 - Patrick confirmó inventario, equipamiento, combate, cinemática y guardado/carga.
+
+## Fase 2 — Entrega 1: recorrido y mapas
+
+- Nuevo recorrido de seis salas, con una ramificación hacia bodega y armería.
+- Mapa grande y minimapa adaptados al recorrido, con contador de seis salas.
+- Encuentros distribuidos en cruce, bodega y sala final; atributos originales conservados.
+- Se mantiene el inventario adicional de las pruebas anteriores.
+- Guardado independiente `madness_fase2_mapa`. Empezar con START NEW GAME.
+- Inspección del SWF y renderizado del mapa realizados; comprobación en Flash Player pendiente.
+
+## Fase 2 — Entrega 2: progresión y recompensas
+
+- Locker con tarjeta nivel 1 en la bodega (sala 5).
+- Puerta derecha de la sala 3 bloqueada hasta obtener esa tarjeta.
+- Locker de la armería (sala 6) con Ingram MAC-10, bandana y dos medkits.
+- Acceso nivel 1 señalado en el mapa.
+- Guardado independiente `madness_fase2_sector`; requiere START NEW GAME para esta prueba.
+- Datos del SWF comprobados con el descompilador; comprobación jugando pendiente.
+
+## Fase 2 — Entrega 3: presentación y cierre
+
+- Fondo del minimapa ampliado para cubrir sus extremos al visitar las salas 1 y 4.
+- Instrucción de cierre integrada en el encabezado del mapa grande, evitando que el pie se mezcle con el minimapa.
+- Guía final de recorrido, tarjeta, locker y comprobación de guardado/carga en FASE_2.md.
+- Se conserva `madness_fase2_sector`; esta corrección de presentación mantiene la partida de la entrega 2.
+- Archivo leído nuevamente con el descompilador y mapa renderizado. Confirmación jugando en Flash Player pendiente.

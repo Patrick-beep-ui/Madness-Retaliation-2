@@ -12,7 +12,7 @@ Abre **[Madness_Retaliation_Prueba.swf](Madness_Retaliation_Prueba.swf)** con el
 
 Cada entrega actualizará ese mismo archivo por commit. No hace falta compilar ni instalar herramientas de desarrollo.
 
-**Versión actual:** prueba 02, comprobada por Patrick. Incluye los cuatro objetos adicionales del inventario inicial y el agente de lentes rojos en el primer combate. El guardado sigue usando `madness_test_inv002`.
+**Versión actual:** sector de prueba de la fase 2: seis salas, mapa y minimapa adaptados, tarjeta nivel 1, acceso cerrado y locker redistribuido. Conserva los cuatro objetos iniciales. Empieza con START NEW GAME; guardado independiente `madness_fase2_sector`.
 
 ## Documentación
 
@@ -24,6 +24,7 @@ Cada entrega actualizará ese mismo archivo por commit. No hace falta compilar n
 | [Catálogo](docs/CATALOGO.md) | Identificadores de armas, cabezas, cuerpos y objetos |
 | [Proceso de trabajo](docs/PROCESO.md) | Modificación del SWF, entrega por GitHub y comprobación jugando |
 | [Pruebas](docs/PRUEBAS.md) | Lo que ya comprobamos y cómo revisar futuras versiones |
+| [Sector de prueba](docs/FASE_2.md) | Recorrido actual y pasos para comprobarlo |
 | [Plan](docs/PLAN.md) | Tareas por fases |
 | [Historial](docs/HISTORIAL.md) | Cambios de cada entrega |
 
