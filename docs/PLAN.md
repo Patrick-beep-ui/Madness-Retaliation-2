@@ -2,7 +2,7 @@
 
 Objetivo: crear una continuación personal conservando las mecánicas, animaciones y sensación del juego original. Primero construiremos una campaña con los recursos existentes; después ampliaremos el catálogo y los comportamientos.
 
-Estado: fases 0–2 confirmadas; mini campaña de la fase 3 implementada y pendiente de comprobación jugando. Continuamos modificando gradualmente el SWF y entregándolo por commit en este repositorio.
+Estado: fases 0–3 confirmadas; diseño general de la fase 4 preparado. Las 12 salas del prototipo quedan fuera de la campaña nueva. Continuamos modificando gradualmente el SWF y entregándolo por commit en este repositorio.
 
 ## Forma de trabajar
 
@@ -54,22 +54,22 @@ Cierre: recorrer todas sus salas sin bloqueos involuntarios; encontrar el locker
 - [x] 3.3 Distribuir tres lockers con una progresión de armas, cabezas, cuerpos y consumibles.
 - [x] 3.4 Integrar una tarjeta, un atajo y una recompensa opcional de exploración.
 - [x] 3.5 Preparar el inventario inicial de campaña y un cierre provisional que permita terminar este sector de forma clara.
-- [ ] 3.6 Completar una partida del sector y comprobar el guardado/carga antes y después de obtener la tarjeta.
+- [x] 3.6 Completar una partida del sector y comprobar el guardado/carga antes y después de obtener la tarjeta.
 
-Entregable: primera mini campaña jugable de principio a fin, con recursos originales.
+Entregable: mini campaña de prueba confirmada por Patrick: «10/10 también, sigue funcionando igual de bien». Se detectaron detalles de fondos y paneles, y se solicitó ver el mapa completo. El recorrido se conserva como prototipo y no se incorporará a la fase 4.
 
 Cierre: progresar mediante exploración y equipo sin depender de objetos gratuitos exclusivos de las pruebas. Mantener una variante de pruebas si facilita revisar encuentros y objetos.
 
 ## Fase 4 — Campaña completa con recursos originales
 
-- [ ] 4.1 Definir el mapa general, sus sectores, el objetivo final y el orden de tarjetas y jefes.
-- [ ] 4.2 Construir los sectores siguientes en entregas pequeñas y conectar sus mapas y accesos.
+- [x] 4.1 Definir el mapa general, sus sectores, el objetivo final y el orden de tarjetas y jefes. Diseño inicial en [FASE_4.md](FASE_4.md).
+- [ ] 4.2 Construir desde cero las cinco zonas nuevas en entregas pequeñas y conectar sus mapas y accesos. Incorporar mapa completo visible, fondos coherentes y paneles accesibles.
 - [ ] 4.3 Completar la nueva distribución de enemigos, lockers, armas, cabezas, cuerpos y consumibles.
 - [ ] 4.4 Integrar y comprobar los jefes y eventos originales necesarios en sus nuevas ubicaciones.
 - [ ] 4.5 Actualizar los contadores de exploración, los secretos y la condición de finalización.
 - [ ] 4.6 Recorrer la campaña completa y resolver dependencias de tarjetas, recompensas y eventos.
 
-Entregable: mod de campaña completo, versión 1.0, utilizando los elementos del original.
+Entregable: mod de campaña completo, versión 1.0, utilizando los elementos del original. El diseño inicial contempla 60 salas nuevas, cinco zonas, cuatro tarjetas y los eventos originales trasladados. Primera entrega: diseño documentado; construcción pendiente.
 
 Cierre: poder empezar y terminar la campaña nueva; todas las zonas previstas deben ser alcanzables con sus requisitos, y mapa, progresión y guardado deben coincidir con la campaña.
 
@@ -132,10 +132,12 @@ Cierre: una partida completa confirmada y un paquete final reproducible, sin pro
 
 ## Siguiente tarea
 
-Siguiente tarea: 3.6, completar la mini campaña en Flash Player y comprobar el guardado/carga antes y después de obtener la tarjeta, así como el cierre en extracción. Las cuatro entregas de esta fase se prepararon en la rama fase/3. Se conserva Madness_Retaliation_Prueba.swf como nombre estable.
+Siguiente tarea: 4.2, construir el acceso de servicio (salas nuevas 1–12) siguiendo [FASE_4.md](FASE_4.md). Este recorrido reemplazará al prototipo, con un guardado independiente. La primera entrega de fase 4 es de diseño y mantiene intacto el SWF comprobado.
 
 ## Bitácora de confirmaciones
 
 - Prueba 01: Patrick confirmó arranque, cinemática, cuatro objetos adicionales, equipamiento y uso en combate, guardado y carga después de cerrar y abrir.
 - Prueba 02: Patrick confirmó que el primer encuentro con un agente de lentes rojos funciona correctamente.
 - Fase 2: Patrick confirmó el recorrido completo, mapas, progresión y guardado/carga: «10/10, todo funcionando correctamente».
+- Fase 3: Patrick confirmó el funcionamiento general de la mini campaña. Señaló fondos poco coherentes con algunas salidas, lockers tapando paneles y preferencia por mostrar todo el mapa desde el inicio. También confirmó que los banners resultaron útiles.
+- Fase 4: Patrick pidió excluir las 12 salas de prueba y diseñar una campaña nueva desde cero.

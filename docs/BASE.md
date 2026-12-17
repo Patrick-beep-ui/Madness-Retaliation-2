@@ -1,6 +1,6 @@
 # Base técnica y funcional
 
-Esta documentación describe las estructuras del juego original y de las primeras pruebas, derivadas de Madness Retaliation v1.5.8. La mini campaña actual de 12 salas se detalla en [FASE_3.md](FASE_3.md); el sector anterior de seis salas está en [FASE_2.md](FASE_2.md). Los nombres de clases y funciones corresponden al código observado al descompilar el SWF. Se documentan los subsistemas necesarios para continuar el mod; no se ha auditado exhaustivamente cada método ni cada encuentro.
+Esta documentación describe las estructuras del juego original y de las primeras pruebas, derivadas de Madness Retaliation v1.5.8. El prototipo jugable de 12 salas se detalla en [FASE_3.md](FASE_3.md); el diseño de la campaña nueva está en [FASE_4.md](FASE_4.md); el sector anterior de seis salas está en [FASE_2.md](FASE_2.md). Los nombres de clases y funciones corresponden al código observado al descompilar el SWF. Se documentan los subsistemas necesarios para continuar el mod; no se ha auditado exhaustivamente cada método ni cada encuentro.
 
 ## Arquitectura
 
@@ -97,6 +97,6 @@ El mapa lógico y la distribución inicial de enemigos se definen en el SWF; los
 
 ## Lo demostrado y lo pendiente
 
-Demostrado jugando por Patrick: inventario añadido, equipamiento, combate, cinemática, guardado/carga y primer encuentro con agente de lentes rojos; también el sector de seis salas de la fase 2, con mapa, minimapa, lockers y acceso por tarjeta.
+Demostrado jugando por Patrick: inventario añadido, equipamiento, combate, cinemática, guardado/carga y primer encuentro con agente de lentes rojos; también el sector de seis salas de la fase 2 y el funcionamiento general del prototipo de 12 salas de la fase 3.
 
-Pendiente: confirmar jugando la mini campaña de 12 salas de la fase 3. Después continuaremos con la campaña completa, recursos nuevos, catálogo ampliado y habilidades nuevas. Cada cambio se preparará y comprobará de forma gradual.
+Pendiente: construir la campaña nueva de la fase 4 según su diseño, adaptando los eventos originales. Después continuaremos con recursos nuevos, catálogo ampliado y habilidades nuevas. Cada cambio se preparará y comprobará de forma gradual.

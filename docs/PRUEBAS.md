@@ -8,10 +8,17 @@
 | Prueba 02 | Primer encuentro con un agente de lentes rojos y funcionamiento durante la prueba | Confirmado |
 | Limpieza del repositorio | Se conservó exactamente el SWF de la prueba 02 | Comprobación histórica previa a la fase 2 |
 | Sector de la fase 2 | Seis salas, mapa y minimapa, tarjeta, puerta, lockers y guardado/carga | Confirmado por Patrick: todo funcionando correctamente |
+| Prototipo de la fase 3 | Funcionamiento general de la mini campaña de 12 salas | Confirmado por Patrick: «10/10 también, sigue funcionando igual de bien» |
 
-## Fase 3 — Pendiente de comprobación jugando
+## Observaciones de la fase 3
 
-Mini campaña implementada en cuatro commits: 12 salas, cuatro encuentros, tres lockers, tarjeta, atajo y cierre en extracción. Se inspeccionaron los datos del SWF y se renderizaron el mapa y los avisos. No se ha observado una partida completa de esta versión. La lista de comprobación está en [FASE_3.md](FASE_3.md).
+Patrick señaló fondos poco coherentes con las salidas y lockers que tapan paneles de ascensor. Prefiere ver el mapa completo desde el inicio, distinguiendo lo explorado de lo pendiente. Los banners funcionaron bien y se conservarán como recurso.
+
+El prototipo se conserva en el SWF y en el historial. Su recorrido queda fuera de la campaña de la fase 4, que se diseñó desde cero.
+
+## Fase 4 — Diseño, construcción pendiente
+
+[FASE_4.md](FASE_4.md) define el mapa general, los desbloqueos, jefes, recompensas y entregas. Esta primera entrega es documental: conserva exactamente el SWF confirmado. La nueva campaña y sus eventos todavía no se han probado jugando.
 
 ## Lista para futuras versiones
 

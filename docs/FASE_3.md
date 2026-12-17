@@ -1,4 +1,6 @@
-# Fase 3 — Sector 01: extracción
+# Fase 3 — Prototipo: extracción
+
+**Confirmado por Patrick:** «10/10 también, sigue funcionando igual de bien». Este recorrido de 12 salas cumplió su función de prueba y no formará parte de la campaña nueva de la fase 4.
 
 Consigue la tarjeta nivel 1 y alcanza la sala 12. El objetivo se muestra en la sala inicial; al llegar a extracción aparece **SECTOR COMPLETADO**. Es un cierre provisional: puedes seguir explorando, volver atrás y guardar.
 
@@ -67,4 +69,4 @@ Guardado independiente: `madness_fase3_campana`. Las partidas de las fases anter
 - [ ] Llegar a la sala 12 y ver SECTOR COMPLETADO; guardar y cargar allí para comprobar que el aviso y la ubicación se recuperen.
 - [ ] Visitar las 12 salas y comprobar el mapa, el minimapa y el 100 % de exploración.
 
-Durante la preparación se inspeccionaron los datos y el código del SWF y se renderizaron el mapa y los avisos de inicio y cierre. No se ha realizado una partida completa en Flash Player en este entorno. Esta fase quedará confirmada cuando Patrick complete el recorrido y reporte el resultado.
+Durante la preparación se inspeccionaron los datos y el código del SWF y se renderizaron el mapa y los avisos de inicio y cierre. No se ha realizado una partida completa en Flash Player en este entorno. Patrick confirmó después el funcionamiento general del prototipo. La lista anterior queda como referencia de comprobación; su reporte no desglosa cada punto individual. Señaló detalles de fondos de salas y lockers que tapan el panel del ascensor. Solicitó un mapa completo visible desde el inicio y valoró positivamente los banners. Estas observaciones se incorporan al diseño de la campaña nueva.
