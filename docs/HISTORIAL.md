@@ -82,3 +82,19 @@ Patrick confirmó que todo el sector funciona correctamente, incluyendo la progr
 - Se puede seguir explorando y guardar después de llegar a extracción; al cargar en la sala 12 se vuelve a mostrar el cierre.
 - Se conserva `madness_fase3_campana` y la compatibilidad con la entrega 3.
 - Guía final y documentación actualizadas. Mapa, inicio y cierre renderizados; datos inspeccionados. Partida completa en Flash Player pendiente de confirmación de Patrick.
+
+## Fase 3 — Confirmación y observaciones de Patrick
+
+- Confirmó el funcionamiento general: «10/10 también, sigue funcionando igual de bien».
+- Señaló fondos poco coherentes con ciertas salidas y lockers que tapan el panel del ascensor.
+- Solicitó ver el mapa completo desde el inicio, diferenciando explorado y pendiente, y valoró positivamente los banners.
+- Decidió que las 12 salas eran un prototipo y no deben formar parte de la campaña de la fase 4.
+
+## Fase 4 — Entrega 1: diseño de la campaña nueva
+
+- Diseño inicial de 60 salas nuevas en cinco zonas, con rutas, desvíos y dos ascensores de regreso.
+- Orden de cuatro tarjetas, emboscada de tarjeta 3, Jebus, Tricky, ADN, batalla final y extracción.
+- Distribución principal de equipo y recompensas opcionales, incluyendo conjuntos de Hank, Sanford y Deimos.
+- Criterios de mapa completo, fondos y paneles; exploración opcional para la victoria y adaptación de los eventos originales.
+- Entregas de construcción y criterios de cierre 1.0 en FASE_4.md.
+- El SWF permanece idéntico al prototipo confirmado. La campaña nueva se construirá en las siguientes entregas.
