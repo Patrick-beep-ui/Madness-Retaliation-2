@@ -12,9 +12,9 @@ Abre **[Madness_Retaliation_Prueba.swf](Madness_Retaliation_Prueba.swf)** con el
 
 Cada entrega actualizará ese mismo archivo por commit. No hace falta compilar ni instalar herramientas de desarrollo.
 
-**Versión jugable:** prototipo de la fase 3, confirmado por Patrick. Empieza con **START NEW GAME** y usa el guardado `madness_fase3_campana`.
+**Versión jugable:** Fase 4, entrega 2: 12 salas construidas hasta Acceso de servicio. Empieza con **START NEW GAME**; guardado independiente `madness_mr2_f4_12`.
 
-**Trabajo actual:** [diseño de la campaña nueva de la fase 4](docs/FASE_4.md): 60 salas en cinco zonas. Las 12 salas del prototipo quedan fuera de esa campaña. Esta primera entrega actualiza los documentos; el SWF conserva el prototipo comprobado.
+Campaña nueva en construcción. Las 12 salas del prototipo anterior quedan fuera de este recorrido. La validación de la campaña completa por Patrick sigue pendiente.
 
 ## Documentación
 

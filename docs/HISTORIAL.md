@@ -98,3 +98,10 @@ Patrick confirmó que todo el sector funciona correctamente, incluyendo la progr
 - Criterios de mapa completo, fondos y paneles; exploración opcional para la victoria y adaptación de los eventos originales.
 - Entregas de construcción y criterios de cierre 1.0 en FASE_4.md.
 - El SWF permanece idéntico al prototipo confirmado. La campaña nueva se construirá en las siguientes entregas.
+
+## Fase 4 — Entrega 2: Acceso de servicio
+
+- Primeras 12 salas completamente nuevas; tarjeta 1, mapa visible desde el inicio, fondos interiores y locker separado del panel.
+- 12 salas activas, 6 encuentros y 6 lockers.
+- Guardado separado `madness_mr2_f4_12`. Las versiones de construcción requieren partida nueva.
+- No se añaden herramientas, workflows ni pruebas automatizadas al repositorio.

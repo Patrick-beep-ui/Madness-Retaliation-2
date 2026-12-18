@@ -1,6 +1,6 @@
 # Fase 4 — Diseño de la campaña 1.0
 
-Estado: primera entrega, diseño general. La campaña todavía no está construida. El SWF disponible sigue siendo el prototipo de la fase 3, confirmado por Patrick. Las 12 salas del prototipo no forman parte de este recorrido: se conservan sus técnicas de edición y los banners.
+Estado: entrega 2, 12 salas nuevas construidas hasta Acceso de servicio. El SWF actual contiene este avance; la confirmación de la campaña completa en Flash Player está pendiente. Las 12 salas del prototipo de la fase 3 no se reutilizan.
 
 ## Objetivo y alcance
 
