@@ -12,7 +12,7 @@ Abre **[Madness_Retaliation_Prueba.swf](Madness_Retaliation_Prueba.swf)** con el
 
 Cada entrega actualizará ese mismo archivo por commit. No hace falta compilar ni instalar herramientas de desarrollo.
 
-**Versión jugable:** Fase 4, entrega 5: 48 salas construidas hasta Laboratorios. Empieza con **START NEW GAME**; guardado independiente `madness_mr2_f4_48`.
+**Versión jugable:** Fase 4, entrega 6: 60 salas construidas hasta Torre y extracción. Empieza con **START NEW GAME**; guardado independiente `madness_mr2_v1`.
 
 Campaña nueva en construcción. Las 12 salas del prototipo anterior quedan fuera de este recorrido. La validación de la campaña completa por Patrick sigue pendiente.
 

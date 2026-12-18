@@ -126,3 +126,10 @@ Patrick confirmó que todo el sector funciona correctamente, incluyendo la progr
 - 48 salas activas, 26 encuentros y 23 lockers.
 - Guardado separado `madness_mr2_f4_48`. Las versiones de construcción requieren partida nueva.
 - No se añaden herramientas, workflows ni pruebas automatizadas al repositorio.
+
+## Fase 4 — Entrega 6: Torre y extracción
+
+- Completa torre, ascensor 53–28 condicionado a tarjeta 4 y PID, secreto, ADN, batalla final, secuencia original y extracción en la sala 60.
+- 60 salas activas, 32 encuentros y 28 lockers.
+- Guardado separado `madness_mr2_v1`. Las versiones de construcción requieren partida nueva.
+- No se añaden herramientas, workflows ni pruebas automatizadas al repositorio.
