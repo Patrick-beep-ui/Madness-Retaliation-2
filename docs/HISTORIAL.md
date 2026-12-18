@@ -119,3 +119,10 @@ Patrick confirmó que todo el sector funciona correctamente, incluyendo la progr
 - 36 salas activas, 19 encuentros y 17 lockers.
 - Guardado separado `madness_mr2_f4_36`. Las versiones de construcción requieren partida nueva.
 - No se añaden herramientas, workflows ni pruebas automatizadas al repositorio.
+
+## Fase 4 — Entrega 5: Laboratorios
+
+- Conecta laboratorios; tarjeta 4, Scanner, equipo avanzado y evento original de Tricky con PID.
+- 48 salas activas, 26 encuentros y 23 lockers.
+- Guardado separado `madness_mr2_f4_48`. Las versiones de construcción requieren partida nueva.
+- No se añaden herramientas, workflows ni pruebas automatizadas al repositorio.

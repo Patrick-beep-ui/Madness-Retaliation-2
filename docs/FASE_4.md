@@ -1,6 +1,6 @@
 # Fase 4 — Diseño de la campaña 1.0
 
-Estado: entrega 4, 36 salas nuevas construidas hasta Archivo y capilla. El SWF actual contiene este avance; la confirmación de la campaña completa en Flash Player está pendiente. Las 12 salas del prototipo de la fase 3 no se reutilizan.
+Estado: entrega 5, 48 salas nuevas construidas hasta Laboratorios. El SWF actual contiene este avance; la confirmación de la campaña completa en Flash Player está pendiente. Las 12 salas del prototipo de la fase 3 no se reutilizan.
 
 ## Objetivo y alcance
 
