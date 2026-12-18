@@ -112,3 +112,10 @@ Patrick confirmó que todo el sector funciona correctamente, incluyendo la progr
 - 24 salas activas, 13 encuentros y 11 lockers.
 - Guardado separado `madness_mr2_f4_24`. Las versiones de construcción requieren partida nueva.
 - No se añaden herramientas, workflows ni pruebas automatizadas al repositorio.
+
+## Fase 4 — Entrega 4: Archivo y capilla
+
+- Conecta el archivo y la capilla; traslada emboscada de tarjeta 3 y Jebus, conserva el halo y prepara la reserva de Deimos.
+- 36 salas activas, 19 encuentros y 17 lockers.
+- Guardado separado `madness_mr2_f4_36`. Las versiones de construcción requieren partida nueva.
+- No se añaden herramientas, workflows ni pruebas automatizadas al repositorio.
