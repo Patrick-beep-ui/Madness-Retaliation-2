@@ -105,3 +105,10 @@ Patrick confirmó que todo el sector funciona correctamente, incluyendo la progr
 - 12 salas activas, 6 encuentros y 6 lockers.
 - Guardado separado `madness_mr2_f4_12`. Las versiones de construcción requieren partida nueva.
 - No se añaden herramientas, workflows ni pruebas automatizadas al repositorio.
+
+## Fase 4 — Entrega 3: Depósitos
+
+- Conecta depósitos, tarjeta 2, reserva de Sanford y ascensor bidireccional 22–4.
+- 24 salas activas, 13 encuentros y 11 lockers.
+- Guardado separado `madness_mr2_f4_24`. Las versiones de construcción requieren partida nueva.
+- No se añaden herramientas, workflows ni pruebas automatizadas al repositorio.
